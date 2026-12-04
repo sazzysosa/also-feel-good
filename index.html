@@ -1054,7 +1054,401 @@
       }
       return 'en';
     }
-// ... existing code ... -->
+
+    // =========================================================================
+    // BILINGUAL DICTIONARY (EN / PL)
+    // =========================================================================
+    const i18n = {
+      en: {
+        topBanner: '1-on-1 Personal Training in Warsaw & Online Coaching + Custom Meal Plans',
+        topBannerCta: 'Book a free discovery chat →',
+        brandSubtitle: 'Training • Nutrition • Wellness',
+        navPlans: 'Coaching & Plans',
+        navMeals: 'Meal Plans',
+        navCalculator: 'Calculator',
+        navBlog: 'Blog',
+        navBook: 'Book a Consultation',
+        headerCta: 'Start Your Plan',
+        heroLocationBadge: 'Warsaw (1-on-1) & Worldwide Online Coaching',
+        heroTitle: 'Train Smarter, Eat Better, and Also Feel Good.',
+        heroSubtitle: 'Sustainable personal training and realistic, delicious meal plans built around your real life—never punishment workouts or boring fad diets. Build lasting strength, daily energy, and confidence at your own pace.',
+        badge1: '✓ Certified Personal Trainer',
+        badge2: '✓ Custom Nutrition & Meal Plans',
+        badge3: '✓ 1-on-1 & Online Coaching',
+        heroPrimaryCta: 'Book Free Discovery Call',
+        heroSecondaryCta: 'Explore Plans & Pricing',
+        heroCardTag: 'The Also Feel Good Method',
+        heroCardStep1Title: '1. Strength That Energizes',
+        heroCardStep1Desc: 'Structured 45–60 min workouts tailored to your body, joints, and schedule.',
+        heroCardStep2Title: '2. Food You Actually Enjoy',
+        heroCardStep2Desc: 'Practical recipes with everyday ingredients—room for chocolate and dining out included.',
+        heroCardStep3Title: '3. Weekly Check-Ins & Support',
+        heroCardStep3Desc: 'Steady accountability and adjustments so your progress never stalls.',
+        heroCardFooterLeft: '📍 Warsaw & Remote Online',
+        heroCardFooterRight: 'Try Macro Estimator →',
+        plansEyebrow: 'Coaching & Packages',
+        plansTitle: 'Training & Nutrition Plans',
+        plansSubtitle: 'Choose standalone personal training, a custom meal plan, or a complete coaching bundle. Click “Choose Plan” to pre-fill your consultation request below.',
+        planTabAll: 'All Plans',
+        planTabTraining: '1-on-1 Personal Training',
+        planTabNutrition: 'Custom Diet & Meal Plans',
+        planTabBundle: 'Complete Transformation Bundles',
+        choosePlanBtn: 'Choose Plan →',
+        calcEyebrow: 'Free Nutrition Tool',
+        calcTitle: 'Daily Calorie & Macro Estimator',
+        calcSubtitle: 'Get a realistic starting estimate for your daily calories, protein, carbs, and healthy fats—then request a tailored meal plan built around your favorite foods.',
+        calcGoalLabel: '1. Your Primary Goal',
+        goalLose: 'Lose Fat',
+        goalMaintain: 'Maintain & Energize',
+        goalBuild: 'Build Muscle',
+        calcWeightLabel: '2. Current Weight (kg)',
+        calcActivityLabel: '3. Weekly Movement & Activity',
+        actLight: 'Lightly active (desk job + 1–2 walks/workouts)',
+        actModerate: 'Moderately active (3–4 workouts/week + daily steps)',
+        actHigh: 'Very active (5+ training sessions or active job)',
+        calcResultEyebrow: 'Your Estimated Daily Targets',
+        calcGoalNoteLose: 'A gentle, sustainable deficit to lose body fat while keeping energy and muscle.',
+        calcGoalNoteMaintain: 'Balanced energy to feel strong, focused, and satisfied all day.',
+        calcGoalNoteBuild: 'A steady surplus to support strength progression and lean muscle growth.',
+        macroProtein: 'Protein',
+        macroCarbs: 'Carbs',
+        macroFuel: 'Energy & focus',
+        macroFats: 'Fats',
+        macroHormones: 'Hormones & health',
+        calcApplyBtn: 'Request a Custom Meal Plan for These Targets',
+        aboutBadge: 'Why “Also Feel Good”?',
+        aboutQuote: '“Looking stronger is great—waking up with steady energy, sleeping better, and enjoying food without guilt is the real win.”',
+        aboutLocationNote: 'Based in Warsaw (Bielany & citywide studio/home sessions) and coaching clients online across Europe.',
+        aboutHeading: 'Fitness that supports your life, not takes it over',
+        aboutBody: 'Too many fitness plans rely on extreme restriction, exhausting workouts, and an “all-or-nothing” mindset that burns you out after three weeks. At Also Feel Good, we focus on progressive strength training, high-protein meals you actually look forward to eating, and habits that survive busy workweeks.',
+        phil1Title: 'Smart Progression',
+        phil1Desc: 'Technique first, steady strength gains, and zero ego lifting.',
+        phil2Title: 'Flexible Nutrition',
+        phil2Desc: 'Simple 20-minute recipes and smart swaps—no banned food lists.',
+        phil3Title: 'Real Accountability',
+        phil3Desc: 'Direct support via WhatsApp & weekly check-ins to keep you moving.',
+        blogEyebrow: 'Articles, Recipes & Guides',
+        blogTitle: 'The Feel Good Journal',
+        blogSubtitle: 'Practical training advice, quick high-protein meal ideas, and sustainable habit guides to help you feel your best every day.',
+        blogTabAll: 'All Posts',
+        blogTabTraining: 'Training Tips',
+        blogTabNutrition: 'Nutrition & Recipes',
+        blogTabMindset: 'Mindset & Habits',
+        readArticleBtn: 'Read article →',
+        noPostsTitle: 'No articles matched your search',
+        noPostsDesc: 'Try another keyword or view all articles in The Feel Good Journal.',
+        resetBlogBtn: 'Show All Articles',
+        modalCtaTitle: 'Want help applying this to your routine?',
+        modalCtaSub: 'Let’s pick the right training session, breakdown, or meal plan for you.',
+        modalBackBtn: '← Back to Journal',
+        modalCtaBtn: 'Book a Consultation →',
+        bookEyebrow: 'Free Discovery Call / Inquiry',
+        bookTitle: 'Let’s Build Your Personal Plan',
+        bookDesc: 'Tell me which training option, calorie breakdown, meal plan, or bundle caught your eye. Send your inquiry via WhatsApp or Email for a personal reply within 24 hours.',
+        bookLocLabel: 'Warsaw Training & Nutrition',
+        bookLocValue: 'Studio/Gym, Home/Travel in Warsaw & Online',
+        bookLangLabel: 'Coaching Languages',
+        bookQuickHint: 'Have a quick question before booking?',
+        bookDirectWa: 'Message on WhatsApp',
+        formNameLabel: 'Your Name *',
+        formContactLabel: 'Email or WhatsApp Number *',
+        formServiceLabel: 'Choose Service / Package *',
+        formGoalLabel: 'Main Goal & Format',
+        formGoal1: 'Sustainable fat loss & feeling lighter',
+        formGoal2: 'Building strength, tone & confidence',
+        formGoal3: 'More daily energy, better habits & meal structure',
+        formGoal4: 'Complete beginner — learning safe gym/home training',
+        formNotesLabel: 'Tell me about your Warsaw district, schedule, food preferences, or goals (optional)',
+        submitWaBtn: 'Send via WhatsApp',
+        submitEmailBtn: 'Send via Email',
+        confirmTitle: 'Your inquiry is ready!',
+        confirmSubtitle: 'Your message has been prepared below. If your WhatsApp or Email app didn’t open automatically, click one of the direct buttons or copy the text:',
+        confirmOpenWa: 'Open WhatsApp',
+        confirmOpenEmail: 'Open Email App',
+        copyMsgBtn: '📋 Copy Text',
+        confirmBackBtn: '← Edit form details',
+        footerSummary: 'Warsaw personal training, calorie & macro breakdowns, full custom meal plans, and practical wellness writing. Built to help you train smarter and feel good.',
+        footerLinksTitle: 'Explore',
+        footerConnectTitle: 'Warsaw & Online',
+        footerAvail: 'In-person training in Warsaw (intro, single, 4x/8x packs & home/travel) + custom nutrition plans.',
+        footerRights: 'All rights reserved.',
+        toastPlanSelected: 'Selected plan in the consultation form below!',
+        toastMacrosApplied: 'Your daily calorie & macro targets were added to your inquiry!',
+        toastCopied: 'Inquiry message copied to clipboard!'
+      },
+      pl: {
+        topBanner: 'Treningi 1 na 1 w Warszawie i Online + Indywidualne Jadłospisy',
+        topBannerCta: 'Umów bezpłatną rozmowę →',
+        brandSubtitle: 'Trening • Żywienie • Dobrostan',
+        navPlans: 'Oferta i Pakiety',
+        navMeals: 'Jadłospisy',
+        navCalculator: 'Kalkulator',
+        navBlog: 'Blog',
+        navBook: 'Rezerwacja',
+        headerCta: 'Rozpocznij plan',
+        heroLocationBadge: 'Warszawa (1 na 1) oraz Coaching Online',
+        heroTitle: 'Trenuj mądrzej, jedz lepiej i po prostu czuj się dobrze.',
+        heroSubtitle: 'Świadomy trening personalny i dopasowane jadłospisy dopasowane do Twojego rytmu dnia — bez katorżniczych treningów i restrykcyjnych diet. Buduj siłę, energię i pewność siebie we własnym tempie.',
+        badge1: '✓ Certyfikowany Trener Personalny',
+        badge2: '✓ Indywidualne Plany Żywieniowe',
+        badge3: '✓ Treningi 1 na 1 i Online',
+        heroPrimaryCta: 'Umów bezpłatną konsultację',
+        heroSecondaryCta: 'Zobacz ofertę i ceny',
+        heroCardTag: 'Metoda Also Feel Good',
+        heroCardStep1Title: '1. Siła, która dodaje energii',
+        heroCardStep1Desc: 'Przemyślane treningi 45–60 min dopasowane do Twoich stawów, celu i grafiku.',
+        heroCardStep2Title: '2. Jedzenie, które naprawdę lubisz',
+        heroCardStep2Desc: 'Proste przepisy ze zwykłych produktów — z miejscem na słodycze i wyjścia na miasto.',
+        heroCardStep3Title: '3. Cotygodniowe podsumowania',
+        heroCardStep3Desc: 'Stałe wsparcie i korekty planu, żebyś nie utknął w martwym punkcie.',
+        heroCardFooterLeft: '📍 Warszawa i Online',
+        heroCardFooterRight: 'Oblicz kalorie i makro →',
+        plansEyebrow: 'Współpraca i Pakiety',
+        plansTitle: 'Plany Treningowe i Żywieniowe',
+        plansSubtitle: 'Wybierz trening personalny, plan żywieniowy lub pełny pakiet. Kliknij „Wybierz pakiet”, aby od razu uzupełnić formularz poniżej.',
+        planTabAll: 'Wszystkie pakiety',
+        planTabTraining: 'Treningi personalne 1 na 1',
+        planTabNutrition: 'Dieta i jadłospisy',
+        planTabBundle: 'Pakiety kompleksowe',
+        choosePlanBtn: 'Wybierz pakiet →',
+        calcEyebrow: 'Darmowe narzędzie',
+        calcTitle: 'Kalkulator Kalorii i Makroskładników',
+        calcSubtitle: 'Sprawdź orientacyjne zapotrzebowanie na kalorie, białko, węglowodany i tłuszcze — a następnie poproś o jadłospis dopasowany do Twoich preferencji.',
+        calcGoalLabel: '1. Twój główny cel',
+        goalLose: 'Redukcja tkanki tłuszczowej',
+        goalMaintain: 'Utrzymanie i energia',
+        goalBuild: 'Budowa masy mięśniowej',
+        calcWeightLabel: '2. Aktualna masa ciała (kg)',
+        calcActivityLabel: '3. Aktywność w ciągu tygodnia',
+        actLight: 'Niska aktywność (praca biurowa + 1–2 spacery/treningi)',
+        actModerate: 'Umiarkowana aktywność (3–4 treningi/tydz. + ruch na co dzień)',
+        actHigh: 'Wysoka aktywność (5+ treningów lub aktywna praca)',
+        calcResultEyebrow: 'Szacowane dzienne zapotrzebowanie',
+        calcGoalNoteLose: 'Łagodny, bezpieczny deficyt pozwalający redukować tkankę tłuszczową bez ciągłego głodu.',
+        calcGoalNoteMaintain: 'Zrównoważona energia zapewniająca dobrą koncentrację i samopoczucie.',
+        calcGoalNoteBuild: 'Lekka nadwyżka wspierająca progres siłowy i budowę mięśni.',
+        macroProtein: 'Białko',
+        macroCarbs: 'Węglowodany',
+        macroFuel: 'Energia i skupienie',
+        macroFats: 'Tłuszcze',
+        macroHormones: 'Hormony i zdrowie',
+        calcApplyBtn: 'Poproś o jadłospis pod te wartości',
+        aboutBadge: 'Dlaczego „Also Feel Good”?',
+        aboutQuote: '„Lepsza sylwetka jest super — ale prawdziwą wygraną jest poranna energia, dobry sen i jedzenie bez poczucia winy.”',
+        aboutLocationNote: 'Działamy w Warszawie (Bielany oraz treningi z dojazdem/w studio na terenie miasta) oraz online.',
+        aboutHeading: 'Fitness, który wspiera Twoje życie, zamiast je komplikować',
+        aboutBody: 'Wiele planów opiera się na skrajnych zakazach, wyczerpujących treningach i myśleniu „wszystko albo nic”, które kończy się zniechęceniem po kilku tygodniach. W Also Feel Good stawiamy na mądrą progresję siły, smaczne posiłki i nawyki, które da się utrzymać w zabieganym tygodniu.',
+        phil1Title: 'Mądra progresja',
+        phil1Desc: 'Najpierw technika i bezpieczny ruch, potem stopniowe dokładanie ciężaru.',
+        phil2Title: 'Elastyczne żywienie',
+        phil2Desc: 'Proste przepisy w 20 minut i mądre zamienniki — bez listy zakazanych produktów.',
+        phil3Title: 'Realne wsparcie',
+        phil3Desc: 'Kontakt na WhatsApp i regularne podsumowania, które utrzymują rytm.',
+        blogEyebrow: 'Artykuły, przepisy i poradniki',
+        blogTitle: 'The Feel Good Journal',
+        blogSubtitle: 'Praktyczne wskazówki treningowe, szybkie przepisy wysokobiałkowe i nawyki, dzięki którym lepiej czujesz się każdego dnia.',
+        blogTabAll: 'Wszystkie wpisy',
+        blogTabTraining: 'Trening',
+        blogTabNutrition: 'Dieta i przepisy',
+        blogTabMindset: 'Nawyki i głowa',
+        readArticleBtn: 'Czytaj artykuł →',
+        noPostsTitle: 'Brak artykułów pasujących do wyszukiwania',
+        noPostsDesc: 'Wpisz inne hasło lub wróć do wszystkich wpisów w The Feel Good Journal.',
+        resetBlogBtn: 'Pokaż wszystkie artykuły',
+        modalCtaTitle: 'Chcesz wdrożyć to w swoim planie?',
+        modalCtaSub: 'Dobierzemy odpowiedni trening, rozkład makro lub jadłospis do Twoich potrzeb.',
+        modalBackBtn: '← Wróć do bloga',
+        modalCtaBtn: 'Umów konsultację →',
+        bookEyebrow: 'Bezpłatna rozmowa / Zapytanie',
+        bookTitle: 'Dobierzmy plan dla Ciebie',
+        bookDesc: 'Wybierz opcję z listy, wpisz swoje dane i wyślij wiadomość przez WhatsApp lub e-mail — odpowiadam osobiście w ciągu 24 godzin.',
+        bookLocLabel: 'Treningi i żywienie (Warszawa)',
+        bookLocValue: 'Studio/Siłownia, dojazd w Warszawie oraz Online',
+        bookLangLabel: 'Języki współpracy',
+        bookQuickHint: 'Masz krótkie pytanie przed zapisem?',
+        bookDirectWa: 'Napisz na WhatsApp',
+        formNameLabel: 'Twoje imię *',
+        formContactLabel: 'E-mail lub numer WhatsApp *',
+        formServiceLabel: 'Wybierz usługę / pakiet *',
+        formGoalLabel: 'Główny cel i forma',
+        formGoal1: 'Zdrowa redukcja tkanki tłuszczowej i lekkość',
+        formGoal2: 'Budowa siły, ujędrnienie i pewność siebie',
+        formGoal3: 'Więcej energii na co dzień, lepsze nawyki i jadłospis',
+        formGoal4: 'Początkujący — bezpieczna nauka treningu',
+        formNotesLabel: 'Dzielnica w Warszawie, dostępność, preferencje żywieniowe lub cel (opcjonalnie)',
+        submitWaBtn: 'Wyślij przez WhatsApp',
+        submitEmailBtn: 'Wyślij przez E-mail',
+        confirmTitle: 'Wiadomość jest gotowa!',
+        confirmSubtitle: 'Podsumowanie zapytania znajduje się poniżej. Jeśli aplikacja nie otworzyła się automatycznie, kliknij jeden z przycisków lub skopiuj treść:',
+        confirmOpenWa: 'Otwórz WhatsApp',
+        confirmOpenEmail: 'Otwórz pocztę e-mail',
+        copyMsgBtn: '📋 Kopiuj treść',
+        confirmBackBtn: '← Wróć do edycji formularza',
+        footerSummary: 'Treningi personalne w Warszawie, wyliczenie kalorii i makro, pełne jadłospisy oraz praktyczne artykuły o zdrowym stylu życia.',
+        footerLinksTitle: 'Nawigacja',
+        footerConnectTitle: 'Warszawa i Online',
+        footerAvail: 'Treningi stacjonarne w Warszawie (wstępny, pojedynczy, pakiety 4x/8x, dojazd) + plany żywieniowe.',
+        footerRights: 'Wszelkie prawa zastrzeżone.',
+        toastPlanSelected: 'Wybrano pakiet w formularzu poniżej!',
+        toastMacrosApplied: 'Dodano Twoje cele kaloryczne i makro do zapytania!',
+        toastCopied: 'Skopiowano treść zapytania!'
+      }
+    };
+
+    // =========================================================================
+    // COACHING PLANS & NUTRITION PACKAGES DATA
+    // =========================================================================
+    const coachingPlans = [
+      {
+        id: 'warsaw-intro',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Warsaw • 1-on-1', pl: 'Warszawa • 1 na 1' },
+        title: { en: 'Initial Assessment & Trial Session', pl: 'Konsultacja wstępna i trening próbny' },
+        price: { en: '160 zł', pl: '160 zł' },
+        duration: { en: '75 min', pl: '75 min' },
+        description: {
+          en: 'Movement screen, goal review, and a guided first workout in Warsaw so we can build a safe starting plan.',
+          pl: 'Wywiad, ocena ruchu, ustalenie celów i pierwszy trening pokazowy w Warszawie.'
+        },
+        features: {
+          en: ['Goal & lifestyle consultation', 'Movement & posture check', 'Guided trial workout', 'Actionable starting tips'],
+          pl: ['Konsultacja celów i trybu życia', 'Ocena ruchu i postawy', 'Trening wprowadzający', 'Wskazówki na start']
+        }
+      },
+      {
+        id: 'warsaw-single',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Warsaw • Single', pl: 'Warszawa • Pojedynczy' },
+        title: { en: 'Single 1-on-1 Personal Training', pl: 'Pojedynczy trening personalny 1 na 1' },
+        price: { en: '190 zł', pl: '190 zł' },
+        duration: { en: '60 min', pl: '60 min' },
+        description: {
+          en: 'Flexible individual coaching session in Warsaw—ideal for technique tune-ups, busy weeks, or testing the waters.',
+          pl: 'Pojedynczy trening indywidualny w Warszawie — idealny na dopracowanie techniki lub przy zmiennym grafiku.'
+        },
+        features: {
+          en: ['60 min coached workout', 'Form & progression tracking', 'Warm-up & mobility guidance', 'Flexible scheduling'],
+          pl: ['60 min prowadzonego treningu', 'Kontrola techniki i progresu', 'Rozgrzewka i mobilność', 'Elastyczne terminy']
+        }
+      },
+      {
+        id: 'warsaw-pack-8',
+        category: 'training',
+        featured: true,
+        badge: { en: 'Most Popular • Warsaw', pl: 'Najczęściej wybierany • Warszawa' },
+        title: { en: '8x Personal Training Pack (1 Month)', pl: 'Pakiet 8 treningów personalnych (1 miesiąc)' },
+        price: { en: '1 360 zł', pl: '1 360 zł' },
+        duration: { en: '8 × 60 min', pl: '8 × 60 min' },
+        description: {
+          en: 'Consistent twice-weekly 1-on-1 training in Warsaw with structured progression and between-session support.',
+          pl: 'Regularne treningi 2 razy w tygodniu w Warszawie z planową progresją i wsparciem między sesjami.'
+        },
+        features: {
+          en: ['8× 60 min 1-on-1 sessions', 'Custom progressive program', 'WhatsApp form & habit support', 'Better per-session rate'],
+          pl: ['8× 60 min treningów 1 na 1', 'Indywidualny plan progresji', 'Wsparcie na WhatsApp', 'Niższa cena za trening']
+        }
+      },
+      {
+        id: 'warsaw-home-travel',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Warsaw • Home / Travel', pl: 'Warszawa • Dojazd / Dom' },
+        title: { en: 'Home / District Coach Session', pl: 'Trening z dojazdem do domu / w dzielnicy' },
+        price: { en: '220 zł', pl: '220 zł' },
+        duration: { en: '60 min', pl: '60 min' },
+        description: {
+          en: 'Personal training at your home or local Warsaw spot—great if you value privacy, travel time savings, or home equipment.',
+          pl: 'Trening w Twoim domu lub wybranym miejscu w Warszawie — wygoda bez dojazdów i pełen komfort.'
+        },
+        features: {
+          en: ['Travel within Warsaw included', 'Home/bodyweight/band routines', 'Full 60 min focused coaching', 'Tailored to your space'],
+          pl: ['Dojazd na terenie Warszawy w cenie', 'Ćwiczenia z masą ciała lub sprzętem domowym', 'Pełne 60 min treningu', 'Plan dopasowany do przestrzeni']
+        }
+      },
+      {
+        id: 'calories-macros-only',
+        category: 'nutrition',
+        featured: false,
+        badge: { en: 'Nutrition • Target Breakdown', pl: 'Żywienie • Wyliczenie makro' },
+        title: { en: 'Calorie & Macro Breakdown Only', pl: 'Tylko rozkład kalorii i makroskładników' },
+        price: { en: '140 zł', pl: '140 zł' },
+        duration: { en: 'Custom PDF', pl: 'Plan PDF' },
+        description: {
+          en: 'Know your exact daily calories, protein, carbs, and fats without rigid meal rules—perfect if you like cooking freely.',
+          pl: 'Poznaj dokładne zapotrzebowanie na kalorie, białko, węglowodany i tłuszcze bez sztywnego jadłospisu.'
+        },
+        features: {
+          en: ['Personalized calorie & macro targets', 'Portion & food-swap cheat sheet', 'Training vs. rest day guidance', '1 adjustment check-in'],
+          pl: ['Indywidualne kalorie i makroskładniki', 'Ściągawka porcji i zamienników', 'Wskazówki na dni treningowe i wolne', '1 korekta po wdrożeniu']
+        }
+      },
+      {
+        id: 'custom-meal-plan',
+        category: 'nutrition',
+        featured: true,
+        badge: { en: 'Nutrition • Full Meal Plan', pl: 'Żywienie • Pełny jadłospis' },
+        title: { en: 'Custom Diet & Full Meal Plan', pl: 'Indywidualny plan dietetyczny i jadłospis' },
+        price: { en: '290 zł', pl: '290 zł' },
+        duration: { en: '14–28 Days', pl: '14–28 dni' },
+        description: {
+          en: 'A practical, tasty meal plan built around foods you already like, your cooking time, and your budget—no bland chicken-and-rice.',
+          pl: 'Smaczny jadłospis dopasowany do lubianych produktów, czasu na gotowanie i budżetu — bez nudnych diet.'
+        },
+        features: {
+          en: ['Custom calorie & macro calculation', 'Delicious recipes with clear macros', 'Smart shopping list & meal swaps', '14-day feedback adjustment'],
+          pl: ['Wyliczenie kalorii i makro', 'Sprawdzone przepisy z podanym makro', 'Lista zakupów i łatwe zamienniki', 'Korekta jadłospisu po 14 dniach']
+        }
+      },
+      {
+        id: 'online-coaching-month',
+        category: 'bundle',
+        featured: false,
+        badge: { en: 'Online • Training + Nutrition', pl: 'Online • Trening + Dieta' },
+        title: { en: 'Monthly Online Coaching & Meal Plan', pl: 'Miesięczny Coaching Online i Jadłospis' },
+        price: { en: '490 zł', pl: '490 zł' },
+        duration: { en: '4 Weeks', pl: '4 tygodnie' },
+        description: {
+          en: 'Complete remote program combining a custom workout plan, custom meal plan, and weekly check-ins wherever you live.',
+          pl: 'Kompleksowa opieka online łącząca indywidualny trening, jadłospis i cotygodniowe podsumowania.'
+        },
+        features: {
+          en: ['Custom gym or home workout plan', 'Tailored meal plan & macro targets', 'Weekly check-ins & plan tweaks', 'Direct chat support'],
+          pl: ['Plan treningowy na siłownię lub do domu', 'Jadłospis i cele makroskładnikowe', 'Cotygodniowe raporty i korekty', 'Stały kontakt na czacie']
+        }
+      },
+      {
+        id: 'warsaw-vip-bundle',
+        category: 'bundle',
+        featured: false,
+        badge: { en: 'Warsaw • Complete Bundle', pl: 'Warszawa • Pakiet Pełny' },
+        title: { en: 'Warsaw 1-on-1 + Custom Meal Plan Bundle', pl: 'Treningi 1 na 1 w Warszawie + Jadłospis' },
+        price: { en: '1 580 zł', pl: '1 580 zł' },
+        duration: { en: '8× 1-on-1 + Plan', pl: '8× 1 na 1 + Dieta' },
+        description: {
+          en: 'Our all-in-one Warsaw package: eight in-person sessions plus a personalized meal plan so training and nutrition work together.',
+          pl: 'Połączenie 8 treningów 1 na 1 w Warszawie i indywidualnego jadłospisu — pełna spójność treningu i diety.'
+        },
+        features: {
+          en: ['8× 60 min 1-on-1 Warsaw sessions', 'Full custom meal plan & swaps', 'Bi-weekly progress review', 'Priority scheduling & support'],
+          pl: ['8× 60 min treningów w Warszawie', 'Pełny jadłospis z zamiennikami', 'Przegląd postępów co 2 tygodnie', 'Priorytetowe terminy i wsparcie']
+        }
+      }
+    ];
+
+    const planDropdownOptions = [
+      { id: 'warsaw-intro', en: 'Initial Assessment & Trial Session — 160 zł (Warsaw)', pl: 'Konsultacja wstępna i trening próbny — 160 zł (Warszawa)' },
+      { id: 'warsaw-single', en: 'Single 1-on-1 Personal Training — 190 zł (Warsaw)', pl: 'Pojedynczy trening personalny 1 na 1 — 190 zł (Warszawa)' },
+      { id: 'warsaw-pack-8', en: '8x Personal Training Pack (1 Month) — 1 360 zł (Warsaw)', pl: 'Pakiet 8 treningów personalnych (1 mies.) — 1 360 zł (Warszawa)' },
+      { id: 'warsaw-home-travel', en: 'Home / District Coach Session — 220 zł (Warsaw)', pl: 'Trening z dojazdem do domu / w dzielnicy — 220 zł (Warszawa)' },
+      { id: 'calories-macros-only', en: 'Calorie & Macro Breakdown Only — 140 zł', pl: 'Tylko rozkład kalorii i makroskładników — 140 zł' },
+      { id: 'custom-meal-plan', en: 'Custom Diet & Full Meal Plan — 290 zł', pl: 'Indywidualny plan dietetyczny i jadłospis — 290 zł' },
+      { id: 'online-coaching-month', en: 'Monthly Online Coaching & Meal Plan — 490 zł', pl: 'Miesięczny Coaching Online i Jadłospis — 490 zł' },
+      { id: 'warsaw-vip-bundle', en: 'Warsaw 1-on-1 + Custom Meal Plan Bundle — 1 580 zł', pl: 'Treningi 1 na 1 w Warszawie + Jadłospis — 1 580 zł' },
+      { id: 'free-discovery-call', en: 'Free Discovery Call / Not Sure Yet', pl: 'Bezpłatna rozmowa wstępna / Pomoc w doborze' }
+    ];
+
     // =========================================================================
     // BLOG POSTS ARRAY ("THE FEEL GOOD JOURNAL")
     // =========================================================================
@@ -1062,7 +1456,311 @@
     // or if a visitor is offline.
     // =========================================================================
     const blogPosts = [
-// ... existing code ... -->
+      {
+        id: 1,
+        category: 'training',
+        readTime: { en: '4 min read', pl: '4 min czytania' },
+        date: '2026-11-18',
+        title: {
+          en: 'How to Build Strength Without Feeling Wrecked After Every Workout',
+          pl: 'Jak budować siłę bez poczucia „zajechania” po każdym treningu'
+        },
+        excerpt: {
+          en: 'More sweat and exhaustion don’t equal better results. Learn how smart progression and 1–2 reps in reserve build steady strength and energy.',
+          pl: 'Więcej potu i zmęczenia nie oznacza lepszych efektów. Zobacz, jak mądra progresja i zapas powtórzeń budują siłę oraz energię.'
+        },
+        paragraphs: {
+          en: [
+            'Many people start a new routine thinking a great workout has to leave them dizzy, sore for four days, or completely drained. In reality, training right up to total exhaustion every session spikes fatigue and makes it harder to stay consistent the following week.',
+            'Sustainable strength comes from repeating key movement patterns—like squats, hinges, pushes, pulls, and carries—and adding small, measurable progress over time, whether that is an extra rep, smoother control, or a modest weight increase.',
+            'Aim to finish most working sets with 1 to 2 clean repetitions “in the tank.” You will still challenge your muscles effectively while leaving the gym feeling energized rather than depleted.'
+          ],
+          pl: [
+            'Wiele osób zaczyna treningi z przekonaniem, że dobry trening musi zostawiać Cię wyczerpanym, z zakwasami na pół tygodnia i brakiem sił. W praktyce ciągłe trenowanie do skrajnego zmęczenia podbija znużenie i utrudnia regularność w kolejnych tygodniach.',
+            'Trwała siła bierze się z powtarzania podstawowych wzorców ruchowych — przysiadów, zawiasów biodrowych, pchnięć, przyciągań i spacerów z obciążeniem — oraz dokładania małych, mierzalnych kroków: dodatkowego powtórzenia, lepszej techniki lub niewielkiego ciężaru.',
+            'Zostawiaj na większości serii 1–2 powtórzenia w zapasie. Dzięki temu mięśnie dostają konkretny bodziec, a Ty wychodzisz z treningu z energią, a nie rozbiciem.'
+          ]
+        }
+      },
+      {
+        id: 2,
+        category: 'nutrition',
+        readTime: { en: '5 min read', pl: '5 min czytania' },
+        date: '2026-11-12',
+        title: {
+          en: 'High-Protein, Zero-Boredom Meals You Can Make in 20 Minutes',
+          pl: 'Wysokobiałkowe i smaczne posiłki w 20 minut — bez nudy na talerzu'
+        },
+        excerpt: {
+          en: 'Simple, satisfying meal formulas using everyday groceries so hitting your protein and calorie goals feels effortless on busy weekdays.',
+          pl: 'Proste schematy posiłków ze zwykłych składników, dzięki którym łatwiej domknąć białko i kalorie w zabiegany dzień.'
+        },
+        paragraphs: {
+          en: [
+            'Meal plans fail when they require exotic ingredients or 45 minutes of cooking every evening. A reliable nutrition routine works best when you have 4 or 5 go-to meals you genuinely enjoy.',
+            'Start with a clear protein anchor (Greek yogurt or skyr, eggs, tofu, chicken breast, turkey, lean beef, or canned tuna/beans), add colorful vegetables or fruit for fiber and volume, and pair with carbs and healthy fats that fit your daily target.',
+            'For example, a savory bowl with roasted potatoes or rice, grilled chicken or marinated tofu, crunchy cucumber and tomatoes, and a yogurt-herb drizzle takes under 20 minutes and keeps you full for hours.'
+          ],
+          pl: [
+            'Jadłospisy upadają wtedy, gdy wymagają egzotycznych składników albo 45 minut stania przy garnkach każdego wieczoru. Najlepiej sprawdza się 4–5 sprawdzonych, lubianych posiłków, do których chętnie wracasz.',
+            'Zacznij od solidnego źródła białka (skyr lub jogurt grecki, jajka, tofu, pierś z kurczaka, indyk, chuda wołowina albo rośliny strączkowe), dorzuć warzywa lub owoce dla objętości i błonnika, a resztę uzupełnij węglowodanami i tłuszczami.',
+            'Przykładowa miska z ziemniakami lub ryżem, kurczakiem albo doprawionym tofu, chrupiącymi warzywami i sosem jogurtowo-ziołowym robi się w niespełna 20 minut i syci na długo.'
+          ]
+        }
+      },
+      {
+        id: 3,
+        category: 'mindset',
+        readTime: { en: '4 min read', pl: '4 min czytania' },
+        date: '2026-11-04',
+        title: {
+          en: 'Why “All-or-Nothing” Is Holding Back Your Fitness—and What to Do Instead',
+          pl: 'Dlaczego myślenie „wszystko albo nic” blokuje Twoje efekty — i co zrobić zamiast tego'
+        },
+        excerpt: {
+          en: 'Missed a workout or had pizza on Friday? That’s normal life, not a reason to restart on Monday. Here is how to build a “never miss twice” mindset.',
+          pl: 'Opuszczony trening albo pizza w piątek to normalne życie, a nie powód, by zaczynać od zera w poniedziałek. Poznaj zasadę „nie opuszczaj dwa razy z rzędu”.'
+        },
+        paragraphs: {
+          en: [
+            'The all-or-nothing trap tells you that if your week isn’t 100% spotless—every workout completed, every meal weighed—you might as well give up until next month.',
+            'Real progress lives in the “good enough” middle: a 30-minute full-body session when work runs late, a balanced lunch after a celebratory dinner, and getting right back to your normal rhythm the very next meal.',
+            'Adopt a simple rule: never miss twice. One imperfect choice changes nothing; chaining three weeks of guilt and quitting is what stalls your momentum.'
+          ],
+          pl: [
+            'Pułapka „wszystko albo nic” podpowiada, że jeśli tydzień nie jest idealny w 100% — każdy trening odhaczony i każdy gram policzony — to lepiej odpuścić do kolejnego poniedziałku.',
+            'Prawdziwe efekty dzieją się w trybie „wystarczająco dobrze”: krótszy 30-minutowy trening w gorszy dzień, normalny posiłek po spotkaniu ze znajomymi i powrót do rutyny już przy kolejnym posiłku.',
+            'Wprowadź prostą zasadę: nie opuszczaj dwa razy z rzędu. Jeden mniej idealny dzień niczego nie psuje — psuje dopiero zniechęcenie i rezygnacja.'
+          ]
+        }
+      }
+    ];
+
+    // =========================================================================
+    // LANGUAGE SWITCHER & UI TRANSLATION
+    // =========================================================================
+    function setLanguage(lang) {
+      currentLang = (lang === 'pl') ? 'pl' : 'en';
+      document.documentElement.lang = currentLang;
+
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnPl = document.getElementById('btn-lang-pl');
+      if (btnEn && btnPl) {
+        if (currentLang === 'en') {
+          btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+          btnPl.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all text-ink-muted hover:text-violetbrand-dark cursor-pointer';
+        } else {
+          btnPl.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+          btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all text-ink-muted hover:text-violetbrand-dark cursor-pointer';
+        }
+      }
+
+      const dict = i18n[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict && Object.prototype.hasOwnProperty.call(dict, key)) {
+          el.textContent = dict[key];
+        }
+      });
+
+      const blogSearchInput = document.getElementById('blog-search-input');
+      if (blogSearchInput) {
+        blogSearchInput.placeholder = currentLang === 'pl' ? 'Szukaj artykułów lub przepisów...' : 'Search articles or recipes...';
+      }
+      const nameInput = document.getElementById('client-name');
+      if (nameInput) {
+        nameInput.placeholder = currentLang === 'pl' ? 'np. Maja Nowak' : 'e.g. Maja Nowak';
+      }
+      const notesInput = document.getElementById('client-notes');
+      if (notesInput) {
+        notesInput.placeholder = currentLang === 'pl'
+          ? 'np. Warszawa Bielany/Śródmieście, 3 treningi w tyg., preferencje żywieniowe...'
+          : 'e.g. Warsaw Bielany/Śródmieście, 3 workouts/week, prefer quick meals...';
+      }
+
+      renderPlans();
+      populatePlanDropdown();
+      updateMacroEstimate();
+      renderBlogPosts();
+    }
+
+    // =========================================================================
+    // PLANS & PACKAGES RENDERING + FILTERING
+    // =========================================================================
+    function renderPlans() {
+      const grid = document.getElementById('plans-grid');
+      if (!grid) return;
+
+      const filtered = currentPlanFilter === 'all'
+        ? coachingPlans
+        : coachingPlans.filter((p) => p.category === currentPlanFilter);
+
+      grid.innerHTML = filtered.map((plan) => {
+        const featuresHtml = plan.features[currentLang]
+          .map((feat) => `<li class="flex items-start gap-2 text-xs sm:text-sm text-ink/85"><span class="text-aqua-dark font-bold shrink-0">✓</span><span>${feat}</span></li>`)
+          .join('');
+
+        return `
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border ${plan.featured ? 'border-2 border-violetbrand shadow-brand-lg' : 'border-surface-line shadow-brand'} flex flex-col justify-between hover:-translate-y-1 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold px-3 py-1 rounded-full ${plan.featured ? 'bg-violetbrand-mist text-violetbrand' : 'bg-aqua-soft text-aqua-dark'}">
+                  ${plan.badge[currentLang]}
+                </span>
+                <span class="text-xs font-semibold text-ink-muted">${plan.duration[currentLang]}</span>
+              </div>
+
+              <h3 class="font-heading font-bold text-xl text-violetbrand-dark mb-2">
+                ${plan.title[currentLang]}
+              </h3>
+
+              <div class="flex items-baseline gap-2 mb-3">
+                <span class="font-heading font-extrabold text-2xl sm:text-3xl text-violetbrand">${plan.price[currentLang]}</span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-ink-muted leading-relaxed mb-5">
+                ${plan.description[currentLang]}
+              </p>
+
+              <ul class="space-y-2 mb-6">
+                ${featuresHtml}
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="selectPlanForBooking('${plan.id}')"
+              class="w-full py-3 px-4 rounded-2xl font-heading font-bold text-sm transition cursor-pointer ${plan.featured ? 'bg-violetbrand hover:bg-violetbrand-mid text-white shadow-sm' : 'bg-surface-lilac hover:bg-violetbrand text-violetbrand-dark hover:text-white'}"
+            >
+              ${i18n[currentLang].choosePlanBtn}
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function filterPlans(cat) {
+      currentPlanFilter = cat;
+      document.querySelectorAll('.plan-tab').forEach((btn) => {
+        if (btn.getAttribute('data-pfilter') === cat) {
+          btn.className = 'plan-tab active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+        } else {
+          btn.className = 'plan-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-surface-lilac cursor-pointer';
+        }
+      });
+      renderPlans();
+    }
+
+    function populatePlanDropdown(selectedId) {
+      const select = document.getElementById('plan-select');
+      if (!select) return;
+      const currentVal = selectedId || select.value || 'custom-meal-plan';
+      select.innerHTML = planDropdownOptions.map((opt) => `
+        <option value="${opt.id}">${opt[currentLang]}</option>
+      `).join('');
+      const hasOption = planDropdownOptions.some((o) => o.id === currentVal);
+      select.value = hasOption ? currentVal : 'custom-meal-plan';
+    }
+
+    function selectPlanForBooking(planId) {
+      populatePlanDropdown(planId);
+      resetConsultationForm();
+      const bookingEl = document.getElementById('booking');
+      if (bookingEl) {
+        bookingEl.scrollIntoView({ behavior: 'smooth' });
+      }
+      showToast(i18n[currentLang].toastPlanSelected);
+    }
+
+    // =========================================================================
+    // CALORIE & MACRO ESTIMATOR
+    // =========================================================================
+    function setCalcGoal(goal) {
+      calcGoal = goal;
+      document.querySelectorAll('.calc-goal-btn').forEach((btn) => {
+        if (btn.getAttribute('data-goal') === goal) {
+          btn.className = 'calc-goal-btn active px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-violetbrand text-white border-violetbrand shadow-sm';
+        } else {
+          btn.className = 'calc-goal-btn px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-surface-lilac text-ink border-surface-line hover:bg-violetbrand-mist';
+        }
+      });
+      updateMacroEstimate();
+    }
+
+    function computeMacroTargets() {
+      const weightInput = document.getElementById('calc-weight');
+      const activitySelect = document.getElementById('calc-activity');
+      const weight = weightInput ? Math.max(40, Math.min(150, Number(weightInput.value) || 68)) : 68;
+      const activity = activitySelect ? activitySelect.value : 'moderate';
+
+      const multipliers = {
+        light: 27,
+        moderate: 30,
+        high: 33
+      };
+      const goalAdjustments = {
+        lose: -350,
+        maintain: 0,
+        build: 250
+      };
+
+      const baseCalories = weight * (multipliers[activity] || 30);
+      const calories = Math.max(1300, Math.round((baseCalories + (goalAdjustments[calcGoal] || 0)) / 10) * 10);
+      const protein = Math.round(weight * 2.0);
+      const fats = Math.max(45, Math.round((calories * 0.27) / 9));
+      const carbs = Math.max(60, Math.round((calories - (protein * 4 + fats * 9)) / 4));
+
+      return { weight, activity, calories, protein, carbs, fats };
+    }
+
+    function updateMacroEstimate() {
+      const { weight, calories, protein, carbs, fats } = computeMacroTargets();
+
+      const weightDisplay = document.getElementById('calc-weight-display');
+      if (weightDisplay) weightDisplay.textContent = `${weight} kg`;
+
+      const calEl = document.getElementById('res-calories');
+      if (calEl) calEl.textContent = calories.toLocaleString('en-US');
+
+      const proEl = document.getElementById('res-protein');
+      if (proEl) proEl.textContent = `${protein}g`;
+
+      const carbEl = document.getElementById('res-carbs');
+      if (carbEl) carbEl.textContent = `${carbs}g`;
+
+      const fatEl = document.getElementById('res-fats');
+      if (fatEl) fatEl.textContent = `${fats}g`;
+
+      const noteEl = document.getElementById('res-goal-note');
+      if (noteEl) {
+        if (calcGoal === 'lose') noteEl.textContent = i18n[currentLang].calcGoalNoteLose;
+        else if (calcGoal === 'build') noteEl.textContent = i18n[currentLang].calcGoalNoteBuild;
+        else noteEl.textContent = i18n[currentLang].calcGoalNoteMaintain;
+      }
+    }
+
+    function applyMacrosToBooking() {
+      const { calories, protein, carbs, fats } = computeMacroTargets();
+      populatePlanDropdown('custom-meal-plan');
+
+      const notesEl = document.getElementById('client-notes');
+      if (notesEl) {
+        const macroLine = currentLang === 'pl'
+          ? `Szacowane cele z kalkulatora: ${calories} kcal (B: ${protein}g, W: ${carbs}g, T: ${fats}g).`
+          : `Estimated targets from calculator: ${calories} kcal (P: ${protein}g, C: ${carbs}g, F: ${fats}g).`;
+        if (!notesEl.value.includes(macroLine)) {
+          notesEl.value = notesEl.value.trim() ? `${notesEl.value.trim()}\n${macroLine}` : macroLine;
+        }
+      }
+
+      resetConsultationForm();
+      const bookingEl = document.getElementById('booking');
+      if (bookingEl) {
+        bookingEl.scrollIntoView({ behavior: 'smooth' });
+      }
+      showToast(i18n[currentLang].toastMacrosApplied);
+    }
+
     // =========================================================================
     // WORDPRESS REST API CONNECTOR + BLOG RENDERING & READER MODAL
     // =========================================================================
