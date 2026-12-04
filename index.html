@@ -1,0 +1,1898 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Also Feel Good | Personal Training, Custom Meal Plans & Wellness Blog</title>
+  <meta name="description" content="Train smarter, eat better, and also feel good. Personalized fitness coaching in Warsaw & online, realistic custom meal plans, and practical wellness articles." />
+
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS configured with Also Feel Good Logo Palette -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            violetbrand: {
+              DEFAULT: '#6D3E91',
+              mid: '#7C4AA3',
+              light: '#9463BA',
+              dark: '#2B1B3D',
+              soft: '#F9F6FC',
+              mist: '#EFE8F7',
+            },
+            aqua: {
+              DEFAULT: '#6CC0BE',
+              mid: '#59B1AE',
+              dark: '#3D8E8C',
+              soft: '#F4F9F9',
+              mist: '#E3F2F2',
+            },
+            ink: {
+              DEFAULT: '#2B1B3D',
+              muted: '#5A4F69',
+            },
+            surface: {
+              DEFAULT: '#FFFFFF',
+              ice: '#F4F9F9',
+              lilac: '#F9F6FC',
+              line: '#E4DFEC',
+            },
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            brand: '0 10px 30px -5px rgba(43, 27, 61, 0.08)',
+            'brand-lg': '0 20px 42px -10px rgba(109, 62, 145, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #2B1B3D;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    /* Subtle violet & seafoam-aqua dot pattern on light surface */
+    .bg-wellness-dots {
+      background-image: radial-gradient(rgba(109, 62, 145, 0.11) 1.5px, transparent 1.5px),
+                        radial-gradient(rgba(108, 192, 190, 0.18) 1.5px, #FFFFFF 1.5px);
+      background-size: 38px 38px;
+      background-position: 0 0, 19px 19px;
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .animate-gentle-float {
+      animation: gentleFloat 5.5s ease-in-out infinite;
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F4F9F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C8B4DC;
+      border-radius: 9999px;
+      border: 2px solid #F4F9F9;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6D3E91;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-aqua-mist selection:text-violetbrand-dark overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- TOP ANNOUNCEMENT BAR                                                  -->
+  <!-- ===================================================================== -->
+  <div class="bg-violetbrand-dark text-white text-xs sm:text-sm py-2.5 px-4 text-center">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-2">
+      <span class="inline-block bg-aqua-mid text-white font-heading font-bold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider">
+        ✨ New Spots Open
+      </span>
+      <span data-i18n="topBanner">
+        1-on-1 Personal Training in Warsaw & Online Coaching + Custom Meal Plans
+      </span>
+      <a href="#booking" class="underline decoration-aqua decoration-2 underline-offset-4 font-semibold text-aqua hover:text-white transition" data-i18n="topBannerCta">
+        Book a free discovery chat →
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY NAVIGATION HEADER                                              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-surface-line shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo & Wordmark -->
+      <a href="#" class="flex items-center gap-3 group shrink-0">
+        <div class="w-12 h-12 rounded-2xl bg-white border border-surface-line p-1 shadow-sm flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform shrink-0">
+          <img
+            src="alsofeelgood_logo.jpeg"
+            alt="Also Feel Good Logo"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            class="w-full h-full object-contain rounded-xl"
+          />
+          <!-- Fallback SVG Emblem if alsofeelgood_logo.jpeg isn't loaded yet -->
+          <svg class="hidden w-7 h-7" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M8 22C10 27 20 29 28 23" stroke="#6D3E91" stroke-width="3" stroke-linecap="round" />
+            <path d="M9 27C13 31 22 31 27 27" stroke="#6CC0BE" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="19" cy="11" r="4" fill="#7C4AA3" />
+            <path d="M13 21L19 16L25 21" stroke="#6D3E91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-heading font-extrabold text-lg sm:text-xl text-violetbrand-dark tracking-tight leading-tight">
+            Also Feel Good
+          </span>
+          <span class="block text-[11px] sm:text-xs font-medium text-aqua-dark" data-i18n="brandSubtitle">
+            Training • Nutrition • Wellness
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-ink/85">
+        <a href="#plans" class="hover:text-violetbrand hover:underline decoration-aqua decoration-2 underline-offset-4 transition" data-i18n="navPlans">Coaching & Plans</a>
+        <a href="#plans" onclick="filterPlans('nutrition')" class="hover:text-violetbrand hover:underline decoration-aqua decoration-2 underline-offset-4 transition" data-i18n="navMeals">Meal Plans</a>
+        <a href="#calculator" class="hover:text-violetbrand hover:underline decoration-aqua decoration-2 underline-offset-4 transition" data-i18n="navCalculator">Calculator</a>
+        <a href="#blog" class="hover:text-violetbrand hover:underline decoration-aqua decoration-2 underline-offset-4 transition" data-i18n="navBlog">Blog</a>
+        <a href="#booking" class="hover:text-violetbrand hover:underline decoration-aqua decoration-2 underline-offset-4 transition" data-i18n="navBook">Book a Consultation</a>
+      </nav>
+
+      <!-- Right Actions: EN/PL Toggle + Primary CTA + Mobile Menu -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Bilingual Toggle Pill (Defaults to EN) -->
+        <div class="inline-flex items-center bg-surface-lilac p-1 rounded-full border border-surface-line" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            id="btn-lang-en"
+            onclick="setLanguage('en')"
+            class="px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            id="btn-lang-pl"
+            onclick="setLanguage('pl')"
+            class="px-2.5 py-1 rounded-full text-xs font-bold transition-all text-ink-muted hover:text-violetbrand-dark cursor-pointer"
+          >
+            PL
+          </button>
+        </div>
+
+        <!-- Primary CTA Button -->
+        <a
+          href="#booking"
+          class="hidden sm:inline-flex items-center gap-1.5 bg-violetbrand hover:bg-violetbrand-mid text-white font-heading font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full shadow-sm transition"
+        >
+          <span data-i18n="headerCta">Start Your Plan</span>
+          <span>→</span>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-2.5 rounded-2xl bg-aqua-soft text-violetbrand-dark border border-aqua-mist hover:bg-aqua-mist transition cursor-pointer"
+        >
+          <svg id="icon-menu-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-surface-line px-4 pt-3 pb-5 space-y-2 shadow-brand">
+      <a href="#plans" onclick="closeMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-semibold text-ink hover:bg-surface-lilac" data-i18n="navPlans">Coaching & Plans</a>
+      <a href="#plans" onclick="filterPlans('nutrition'); closeMobileMenu();" class="block px-4 py-2.5 rounded-2xl font-semibold text-ink hover:bg-surface-lilac" data-i18n="navMeals">Meal Plans</a>
+      <a href="#calculator" onclick="closeMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-semibold text-ink hover:bg-surface-lilac" data-i18n="navCalculator">Calculator</a>
+      <a href="#blog" onclick="closeMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-semibold text-ink hover:bg-surface-lilac" data-i18n="navBlog">Blog</a>
+      <a href="#booking" onclick="closeMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-semibold text-violetbrand hover:bg-aqua-soft" data-i18n="navBook">Book a Consultation</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION                                                          -->
+  <!-- ===================================================================== -->
+  <section class="relative bg-wellness-dots py-14 sm:py-20 lg:py-24 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Copy Column -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2 bg-aqua-soft border border-aqua/40 text-violetbrand-dark px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-aqua-mid"></span>
+            <span data-i18n="heroLocationBadge">Warsaw (1-on-1) & Worldwide Online Coaching</span>
+          </div>
+
+          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] text-violetbrand-dark leading-[1.12] tracking-tight" data-i18n="heroTitle">
+            Train Smarter, Eat Better, and Also Feel Good.
+          </h1>
+
+          <p class="text-base sm:text-lg text-ink-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed" data-i18n="heroSubtitle">
+            Sustainable personal training and realistic, delicious meal plans built around your real life—never punishment workouts or boring fad diets. Build lasting strength, daily energy, and confidence at your own pace.
+          </p>
+
+          <!-- Value Badges -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs sm:text-sm font-semibold text-ink">
+            <span class="bg-white border border-surface-line px-3.5 py-2 rounded-full shadow-sm" data-i18n="badge1">
+              ✓ Certified Personal Trainer
+            </span>
+            <span class="bg-white border border-surface-line px-3.5 py-2 rounded-full shadow-sm" data-i18n="badge2">
+              ✓ Custom Nutrition & Meal Plans
+            </span>
+            <span class="bg-white border border-surface-line px-3.5 py-2 rounded-full shadow-sm" data-i18n="badge3">
+              ✓ 1-on-1 & Online Coaching
+            </span>
+          </div>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a
+              href="#booking"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-violetbrand hover:bg-violetbrand-mid text-white font-heading font-bold text-base px-7 py-4 rounded-full shadow-brand-lg hover:-translate-y-0.5 transition-all"
+            >
+              <span data-i18n="heroPrimaryCta">Book Free Discovery Call</span>
+              <span>→</span>
+            </a>
+
+            <a
+              href="#plans"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-aqua-mid hover:bg-aqua-dark text-white font-heading font-bold text-base px-7 py-4 rounded-full shadow-brand hover:-translate-y-0.5 transition-all"
+            >
+              <span data-i18n="heroSecondaryCta">Explore Plans & Pricing</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Brand Showcase Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="w-full max-w-md bg-white rounded-[2.25rem] border border-surface-line p-6 sm:p-8 shadow-brand-lg space-y-5 animate-gentle-float">
+            <!-- Embedded Logo Showcase -->
+            <div class="bg-gradient-to-br from-surface-lilac via-white to-aqua-soft rounded-3xl border border-surface-line p-5 flex flex-col items-center justify-center text-center">
+              <div class="w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center">
+                <img
+                  src="alsofeelgood_logo.jpeg"
+                  alt="Also Feel Good Logo"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="max-h-full max-w-full object-contain drop-shadow-sm"
+                />
+                <!-- Fallback SVG Logo if alsofeelgood_logo.jpeg is not yet in the working folder -->
+                <svg class="hidden w-32 h-32" viewBox="0 0 120 120" fill="none" aria-label="Also Feel Good Emblem">
+                  <path d="M22 72C30 92 66 98 94 76" stroke="#6D3E91" stroke-width="7" stroke-linecap="round" />
+                  <path d="M26 88C40 103 74 103 90 88" stroke="#6CC0BE" stroke-width="5" stroke-linecap="round" />
+                  <path d="M36 99C50 110 74 110 86 100" stroke="#59B1AE" stroke-width="4" stroke-linecap="round" />
+                  <path d="M18 64C16 32 42 12 72 15L66 9L84 18L68 29L71 21C46 19 23 36 24 64H18Z" fill="#6CC0BE" />
+                  <circle cx="62" cy="34" r="7" fill="#7C4AA3" />
+                  <path d="M46 68L62 46L78 68" stroke="#6D3E91" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="mt-2 inline-block bg-violetbrand-mist text-violetbrand font-heading font-bold text-[11px] uppercase tracking-wider px-3 py-1 rounded-full" data-i18n="heroCardTag">
+                The Also Feel Good Method
+              </span>
+            </div>
+
+            <!-- 3 Pillars -->
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-2xl bg-surface-lilac border border-violetbrand/15 flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-violetbrand text-white flex items-center justify-center text-sm font-bold shrink-0">
+                  01
+                </div>
+                <div>
+                  <h3 class="font-heading font-bold text-sm sm:text-base text-violetbrand-dark" data-i18n="heroCardStep1Title">1. Strength That Energizes</h3>
+                  <p class="text-xs text-ink-muted mt-0.5" data-i18n="heroCardStep1Desc">
+                    Structured 45–60 min workouts tailored to your body, joints, and schedule.
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-aqua-soft border border-aqua/35 flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-aqua-mid text-white flex items-center justify-center text-sm font-bold shrink-0">
+                  02
+                </div>
+                <div>
+                  <h3 class="font-heading font-bold text-sm sm:text-base text-violetbrand-dark" data-i18n="heroCardStep2Title">2. Food You Actually Enjoy</h3>
+                  <p class="text-xs text-ink-muted mt-0.5" data-i18n="heroCardStep2Desc">
+                    Practical recipes with everyday ingredients—room for chocolate and dining out included.
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-surface-ice border border-surface-line flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-violetbrand-dark text-white flex items-center justify-center text-sm font-bold shrink-0">
+                  03
+                </div>
+                <div>
+                  <h3 class="font-heading font-bold text-sm sm:text-base text-violetbrand-dark" data-i18n="heroCardStep3Title">3. Weekly Check-Ins & Support</h3>
+                  <p class="text-xs text-ink-muted mt-0.5" data-i18n="heroCardStep3Desc">
+                    Steady accountability and adjustments so your progress never stalls.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-surface-line flex items-center justify-between text-xs text-ink-muted">
+              <span data-i18n="heroCardFooterLeft">📍 Warsaw & Remote Online</span>
+              <a href="#calculator" class="font-bold text-violetbrand hover:text-aqua-dark transition" data-i18n="heroCardFooterRight">
+                Try Macro Estimator →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SERVICES & COACHING PACKAGES ("TRAINING & NUTRITION PLANS")           -->
+  <!-- ===================================================================== -->
+  <section id="plans" class="py-16 sm:py-24 bg-surface-ice border-y border-surface-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-violetbrand bg-violetbrand-mist px-3.5 py-1 rounded-full mb-3" data-i18n="plansEyebrow">
+          Coaching & Packages
+        </span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-violetbrand-dark mb-3" data-i18n="plansTitle">
+          Training & Nutrition Plans
+        </h2>
+        <p class="text-ink-muted text-base" data-i18n="plansSubtitle">
+          Choose standalone personal training, a custom meal plan, or a complete coaching bundle. Click “Choose Plan” to pre-fill your consultation request below.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" id="plan-filter-tabs">
+        <button
+          type="button"
+          onclick="filterPlans('all')"
+          data-pfilter="all"
+          class="plan-tab active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer"
+          data-i18n="planTabAll"
+        >
+          All Plans
+        </button>
+        <button
+          type="button"
+          onclick="filterPlans('training')"
+          data-pfilter="training"
+          class="plan-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-surface-lilac cursor-pointer"
+          data-i18n="planTabTraining"
+        >
+          1-on-1 Personal Training
+        </button>
+        <button
+          type="button"
+          onclick="filterPlans('nutrition')"
+          data-pfilter="nutrition"
+          class="plan-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-aqua-soft cursor-pointer"
+          data-i18n="planTabNutrition"
+        >
+          Custom Diet & Meal Plans
+        </button>
+        <button
+          type="button"
+          onclick="filterPlans('bundle')"
+          data-pfilter="bundle"
+          class="plan-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-surface-lilac cursor-pointer"
+          data-i18n="planTabBundle"
+        >
+          Complete Transformation Bundles
+        </button>
+      </div>
+
+      <!-- Plans Grid (Rendered Dynamically) -->
+      <div id="plans-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE DAILY CALORIE & MACRO ESTIMATOR                           -->
+  <!-- ===================================================================== -->
+  <section id="calculator" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-aqua-dark bg-aqua-soft border border-aqua/35 px-3.5 py-1 rounded-full mb-3" data-i18n="calcEyebrow">
+          Free Nutrition Tool
+        </span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-violetbrand-dark mb-3" data-i18n="calcTitle">
+          Daily Calorie & Macro Estimator
+        </h2>
+        <p class="text-ink-muted text-base" data-i18n="calcSubtitle">
+          Get a realistic starting estimate for your daily calories, protein, carbs, and healthy fats—then request a tailored meal plan built around your favorite foods.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-[2rem] border border-surface-line shadow-brand-lg overflow-hidden">
+        <div class="grid lg:grid-cols-12">
+          <!-- Left Inputs Column -->
+          <div class="lg:col-span-6 p-7 sm:p-9 space-y-5 border-b lg:border-b-0 lg:border-r border-surface-line">
+            <!-- Goal Selector -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wide text-violetbrand-dark mb-2" data-i18n="calcGoalLabel">
+                1. Your Primary Goal
+              </label>
+              <div class="grid grid-cols-3 gap-2" id="calc-goal-buttons">
+                <button
+                  type="button"
+                  onclick="setCalcGoal('lose')"
+                  data-goal="lose"
+                  class="calc-goal-btn px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-surface-lilac text-ink border-surface-line hover:bg-violetbrand-mist"
+                  data-i18n="goalLose"
+                >
+                  Lose Fat
+                </button>
+                <button
+                  type="button"
+                  onclick="setCalcGoal('maintain')"
+                  data-goal="maintain"
+                  class="calc-goal-btn active px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-violetbrand text-white border-violetbrand shadow-sm"
+                  data-i18n="goalMaintain"
+                >
+                  Maintain & Energize
+                </button>
+                <button
+                  type="button"
+                  onclick="setCalcGoal('build')"
+                  data-goal="build"
+                  class="calc-goal-btn px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-surface-lilac text-ink border-surface-line hover:bg-violetbrand-mist"
+                  data-i18n="goalBuild"
+                >
+                  Build Muscle
+                </button>
+              </div>
+            </div>
+
+            <!-- Weight Input -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="calc-weight" class="text-xs font-bold uppercase tracking-wide text-violetbrand-dark" data-i18n="calcWeightLabel">
+                  2. Current Weight (kg)
+                </label>
+                <span id="calc-weight-display" class="font-heading font-bold text-base text-violetbrand">68 kg</span>
+              </div>
+              <input
+                type="range"
+                id="calc-weight"
+                min="40"
+                max="150"
+                value="68"
+                oninput="updateMacroEstimate()"
+                class="w-full accent-violetbrand cursor-pointer"
+              />
+              <div class="flex justify-between text-[11px] text-ink-muted mt-1">
+                <span>40 kg</span>
+                <span>95 kg</span>
+                <span>150 kg</span>
+              </div>
+            </div>
+
+            <!-- Activity Level -->
+            <div>
+              <label for="calc-activity" class="block text-xs font-bold uppercase tracking-wide text-violetbrand-dark mb-1.5" data-i18n="calcActivityLabel">
+                3. Weekly Movement & Activity
+              </label>
+              <select
+                id="calc-activity"
+                onchange="updateMacroEstimate()"
+                class="w-full px-4 py-3 rounded-2xl bg-surface-lilac border border-surface-line text-sm text-ink font-medium focus:outline-none focus:ring-2 focus:ring-violetbrand"
+              >
+                <option value="light" data-i18n="actLight">Lightly active (desk job + 1–2 walks/workouts)</option>
+                <option value="moderate" selected data-i18n="actModerate">Moderately active (3–4 workouts/week + daily steps)</option>
+                <option value="high" data-i18n="actHigh">Very active (5+ training sessions or active job)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Right Results Column -->
+          <div class="lg:col-span-6 p-7 sm:p-9 bg-aqua-soft/75 flex flex-col justify-between space-y-6">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-aqua-dark mb-1" data-i18n="calcResultEyebrow">
+                Your Estimated Daily Targets
+              </span>
+              <div class="flex items-baseline gap-2">
+                <span id="res-calories" class="font-heading font-extrabold text-4xl sm:text-5xl text-violetbrand-dark">2,040</span>
+                <span class="font-heading font-bold text-lg text-ink-muted">kcal / day</span>
+              </div>
+              <p id="res-goal-note" class="text-xs sm:text-sm text-ink-muted mt-1" data-i18n="calcGoalNoteMaintain">
+                Balanced energy to feel strong, focused, and satisfied all day.
+              </p>
+
+              <!-- Macro Cards -->
+              <div class="grid grid-cols-3 gap-3 mt-6">
+                <div class="bg-white rounded-2xl p-3.5 border border-surface-line text-center shadow-sm">
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-violetbrand" data-i18n="macroProtein">Protein</span>
+                  <span id="res-protein" class="block font-heading font-extrabold text-xl sm:text-2xl text-violetbrand-dark mt-0.5">136g</span>
+                  <span class="block text-[11px] text-ink-muted">2.0g / kg</span>
+                </div>
+                <div class="bg-white rounded-2xl p-3.5 border border-surface-line text-center shadow-sm">
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-aqua-dark" data-i18n="macroCarbs">Carbs</span>
+                  <span id="res-carbs" class="block font-heading font-extrabold text-xl sm:text-2xl text-violetbrand-dark mt-0.5">238g</span>
+                  <span class="block text-[11px] text-ink-muted" data-i18n="macroFuel">Energy & focus</span>
+                </div>
+                <div class="bg-white rounded-2xl p-3.5 border border-surface-line text-center shadow-sm">
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-violetbrand-mid" data-i18n="macroFats">Fats</span>
+                  <span id="res-fats" class="block font-heading font-extrabold text-xl sm:text-2xl text-violetbrand-dark mt-0.5">60g</span>
+                  <span class="block text-[11px] text-ink-muted" data-i18n="macroHormones">Hormones & health</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button
+                type="button"
+                onclick="applyMacrosToBooking()"
+                class="w-full bg-violetbrand hover:bg-violetbrand-mid text-white font-heading font-bold text-sm sm:text-base py-4 px-6 rounded-2xl shadow-brand hover:-translate-y-0.5 transition-all cursor-pointer flex items-center justify-center gap-2"
+              >
+                <span>🥗</span>
+                <span data-i18n="calcApplyBtn">Request a Custom Meal Plan for These Targets</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- ABOUT / COACHING PHILOSOPHY SECTION                                   -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-16 sm:py-24 bg-violetbrand-dark text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5">
+          <div class="bg-violetbrand/35 border border-aqua/30 rounded-[2rem] p-7 sm:p-8 space-y-5">
+            <span class="inline-block bg-aqua-mid text-white font-heading font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full" data-i18n="aboutBadge">
+              Why “Also Feel Good”?
+            </span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-white leading-snug" data-i18n="aboutQuote">
+              “Looking stronger is great—waking up with steady energy, sleeping better, and enjoying food without guilt is the real win.”
+            </h2>
+            <p class="text-sm text-white/80 leading-relaxed" data-i18n="aboutLocationNote">
+              Based in Warsaw (Bielany & citywide studio/home sessions) and coaching clients online across Europe.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <h3 class="font-heading font-bold text-3xl sm:text-4xl text-white" data-i18n="aboutHeading">
+            Fitness that supports your life, not takes it over
+          </h3>
+          <p class="text-white/85 text-base leading-relaxed" data-i18n="aboutBody">
+            Too many fitness plans rely on extreme restriction, exhausting workouts, and an “all-or-nothing” mindset that burns you out after three weeks. At Also Feel Good, we focus on progressive strength training, high-protein meals you actually look forward to eating, and habits that survive busy workweeks.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-2">
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+              <span class="inline-block text-xs font-heading font-bold uppercase tracking-wider text-aqua mb-1.5">01 • Strength</span>
+              <h4 class="font-heading font-bold text-base text-white mb-1" data-i18n="phil1Title">Smart Progression</h4>
+              <p class="text-xs text-white/80" data-i18n="phil1Desc">Technique first, steady strength gains, and zero ego lifting.</p>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+              <span class="inline-block text-xs font-heading font-bold uppercase tracking-wider text-aqua mb-1.5">02 • Nutrition</span>
+              <h4 class="font-heading font-bold text-base text-white mb-1" data-i18n="phil2Title">Flexible Nutrition</h4>
+              <p class="text-xs text-white/80" data-i18n="phil2Desc">Simple 20-minute recipes and smart swaps—no banned food lists.</p>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+              <span class="inline-block text-xs font-heading font-bold uppercase tracking-wider text-aqua mb-1.5">03 • Support</span>
+              <h4 class="font-heading font-bold text-base text-white mb-1" data-i18n="phil3Title">Real Accountability</h4>
+              <p class="text-xs text-white/80" data-i18n="phil3Desc">Direct support via WhatsApp & weekly check-ins to keep you moving.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE BLOG SPACE ("THE FEEL GOOD JOURNAL")                      -->
+  <!-- ===================================================================== -->
+  <section id="blog" class="py-16 sm:py-24 bg-surface-lilac">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-violetbrand bg-white border border-surface-line px-3.5 py-1 rounded-full mb-3" data-i18n="blogEyebrow">
+          Articles, Recipes & Guides
+        </span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-violetbrand-dark mb-3" data-i18n="blogTitle">
+          The Feel Good Journal
+        </h2>
+        <p class="text-ink-muted text-base" data-i18n="blogSubtitle">
+          Practical training advice, quick high-protein meal ideas, and sustainable habit guides to help you feel your best every day.
+        </p>
+      </div>
+
+      <!-- Search + Category Filter Pills -->
+      <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10">
+        <!-- Blog Search -->
+        <div class="relative w-full md:w-80 shrink-0">
+          <span class="absolute left-4 top-1/2 -translate-y-1/2 text-ink-muted pointer-events-none">🔍</span>
+          <input
+            type="text"
+            id="blog-search-input"
+            oninput="handleBlogSearch(this.value)"
+            placeholder="Search articles or recipes..."
+            class="w-full pl-11 pr-9 py-3 rounded-full bg-white border border-surface-line text-sm text-ink placeholder-ink-muted/60 focus:outline-none focus:ring-2 focus:ring-violetbrand shadow-sm"
+          />
+          <button
+            type="button"
+            id="clear-blog-search-btn"
+            onclick="clearBlogSearch()"
+            aria-label="Clear search"
+            class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-aqua-soft text-violetbrand-dark text-xs font-bold hover:bg-aqua-mist transition cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Blog Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center md:justify-end gap-2">
+          <button
+            type="button"
+            onclick="filterBlog('all')"
+            data-bfilter="all"
+            class="blog-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer"
+            data-i18n="blogTabAll"
+          >
+            All Posts
+          </button>
+          <button
+            type="button"
+            onclick="filterBlog('training')"
+            data-bfilter="training"
+            class="blog-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-aqua-soft cursor-pointer"
+            data-i18n="blogTabTraining"
+          >
+            Training Tips
+          </button>
+          <button
+            type="button"
+            onclick="filterBlog('nutrition')"
+            data-bfilter="nutrition"
+            class="blog-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-aqua-soft cursor-pointer"
+            data-i18n="blogTabNutrition"
+          >
+            Nutrition & Recipes
+          </button>
+          <button
+            type="button"
+            onclick="filterBlog('mindset')"
+            data-bfilter="mindset"
+            class="blog-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-aqua-soft cursor-pointer"
+            data-i18n="blogTabMindset"
+          >
+            Mindset & Habits
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-white/15">
+        <p class="text-xs text-white/80 mb-3" data-i18n="bookQuickHint">Have a quick question before booking?</p>
+        <!-- Replace 48690768000 with your WhatsApp phone number in international format -->
+        <a
+          href="https://wa.me/48690768000?text=Hi!%20I%20visited%20alsofeelgood.com%20and%20would%20love%20to%20ask%20about%20coaching%20%2F%20meal%20plans."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold py-3.5 px-5 rounded-2xl shadow-md transition"
+        >
+          <span>💬</span>
+          <span data-i18n="bookDirectWa">Message on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<!-- FOOTER                                                                -->
+<!-- ===================================================================== -->
+<footer class="bg-violetbrand-dark text-white/85 pt-14 pb-10 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-white/10 text-sm">
+      <div class="md:col-span-5 space-y-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center overflow-hidden shrink-0">
+            <img
+              src="alsofeelgood_logo.jpeg"
+              alt="Also Feel Good Logo"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              class="w-full h-full object-contain rounded-lg"
+            />
+            <span class="hidden font-heading font-extrabold text-violetbrand text-xs">AFG</span>
+          </div>
+          <span class="font-heading font-extrabold text-lg text-white">Also Feel Good</span>
+        </div>
+        <p class="text-xs sm:text-sm text-white/75 leading-relaxed" data-i18n="footerSummary">
+          Warsaw personal training, calorie & macro breakdowns, full custom meal plans, and practical wellness writing. Built to help you train smarter and feel good.
+        </p>
+      </div>
+
+      <div class="md:col-span-3 space-y-2.5">
+        <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider" data-i18n="footerLinksTitle">Explore</h3>
+        <ul class="space-y-2 text-xs sm:text-sm text-white/75">
+          <li><a href="#plans" class="hover:text-aqua transition" data-i18n="navPlans">Coaching & Plans</a></li>
+          <li><a href="#calculator" class="hover:text-aqua transition" data-i18n="navCalculator">Calculator</a></li>
+          <li><a href="#blog" class="hover:text-aqua transition" data-i18n="navBlog">Blog</a></li>
+          <li><a href="#booking" class="hover:text-aqua transition" data-i18n="navBook">Book a Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4 space-y-2.5">
+        <h3 class="font-heading font-bold text-white text-sm uppercase tracking-wider" data-i18n="footerConnectTitle">Warsaw & Online</h3>
+        <p class="text-xs sm:text-sm text-white/75 leading-relaxed" data-i18n="footerAvail">
+          In-person training in Warsaw (intro, single, 4x/8x packs & home/travel) + custom nutrition plans.
+        </p>
+        <p class="text-xs text-aqua font-semibold">alsofeelgood.com</p>
+      </div>
+    </div>
+
+    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/60">
+      <p>© <span id="current-year">2026</span> Also Feel Good. <span data-i18n="footerRights">All rights reserved.</span></p>
+      <p>Warsaw • Online</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================================================================== -->
+<!-- ARTICLE READER MODAL                                                  -->
+<!-- ===================================================================== -->
+<div id="article-modal" onclick="closeArticleModal()" class="hidden fixed inset-0 z-50 bg-violetbrand-dark/80 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-white rounded-[2rem] max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-9 shadow-2xl border border-surface-line" onclick="event.stopPropagation()">
+    <div class="flex items-center justify-between gap-3 mb-4">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+        <span id="modal-article-category" class="bg-aqua-soft text-aqua-dark px-3 py-1 rounded-full"></span>
+        <span id="modal-article-readtime" class="text-ink-muted"></span>
+        <span id="modal-article-date" class="text-ink-muted"></span>
+      </div>
+      <button
+        type="button"
+        onclick="closeArticleModal()"
+        aria-label="Close article"
+        class="w-9 h-9 rounded-full bg-surface-lilac text-violetbrand-dark font-bold hover:bg-violetbrand-mist transition cursor-pointer"
+      >
+        ✕
+      </button>
+    </div>
+
+    <h3 id="modal-article-title" class="font-heading font-extrabold text-2xl sm:text-3xl text-violetbrand-dark leading-snug mb-5"></h3>
+    <div id="modal-article-content" class="space-y-4 text-sm sm:text-base text-ink/90 leading-relaxed"></div>
+
+    <div class="mt-8 pt-6 border-t border-surface-line flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="font-heading font-bold text-sm text-violetbrand-dark" data-i18n="modalCtaTitle">Want help applying this to your routine?</p>
+        <p class="text-xs text-ink-muted" data-i18n="modalCtaSub">Let’s pick the right training session, breakdown, or meal plan for you.</p>
+      </div>
+      <div class="flex items-center gap-3 w-full sm:w-auto">
+        <button
+          type="button"
+          onclick="closeArticleModal()"
+          class="px-4 py-2.5 rounded-xl bg-surface-lilac text-ink text-xs font-bold hover:bg-violetbrand-mist transition cursor-pointer"
+          data-i18n="modalBackBtn"
+        >
+          ← Back to Journal
+        </button>
+        <a
+          href="#booking"
+          onclick="closeArticleModal()"
+          class="px-5 py-2.5 rounded-xl bg-violetbrand hover:bg-violetbrand-mid text-white text-xs font-heading font-bold transition text-center"
+          data-i18n="modalCtaBtn"
+        >
+          Book a Consultation →
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- TOAST BANNER                                                          -->
+<!-- ===================================================================== -->
+<div id="toast-banner" class="hidden fixed bottom-5 right-5 z-50 bg-violetbrand-dark text-white px-5 py-3.5 rounded-2xl shadow-brand-lg text-xs sm:text-sm font-semibold flex items-center gap-2 border border-aqua/40">
+  <span>✅</span>
+  <span id="toast-message"></span>
+</div>
+
+<!-- ===================================================================== -->
+<!-- APPLICATION DATA & INTERACTIVE JAVASCRIPT                             -->
+<!-- ===================================================================== -->
+<script>
+    // =========================================================================
+    // CONFIGURATION — Update your WhatsApp number & email here anytime
+    // =========================================================================
+    const COACH_WHATSAPP = '48690768000'; // Digits only with country code
+    const COACH_EMAIL = 'hello@alsofeelgood.com';
+
+    let currentLang = 'en';
+    let currentPlanFilter = 'all';
+    let currentBlogFilter = 'all';
+    let currentBlogSearch = '';
+    let calcGoal = 'maintain';
+    let submitChannel = 'whatsapp';
+    let latestInquiryText = '';
+
+    // =========================================================================
+    // BILINGUAL UI DICTIONARY (ENGLISH & POLISH)
+    // =========================================================================
+    const i18n = {
+      en: {
+        topBanner: 'Warsaw Personal Training (Intro, 1-on-1 & Home/Travel) + Calorie Breakdowns & Custom Meal Plans',
+        topBannerCta: 'Book a free discovery chat →',
+        brandSubtitle: 'Training • Nutrition • Wellness',
+        navPlans: 'Coaching & Plans',
+        navMeals: 'Nutrition & Meals',
+        navCalculator: 'Calculator',
+        navBlog: 'Blog',
+        navBook: 'Book a Consultation',
+        headerCta: 'Start Your Plan',
+        heroLocationBadge: 'Warsaw (Studio, Home & Travel) + Online Nutrition',
+        heroTitle: 'Train Smarter, Eat Better, and Also Feel Good.',
+        heroSubtitle: 'Sustainable personal training in Warsaw alongside standalone calorie & macro breakdowns, full custom meal plans, and realistic coaching—built around your real life without punishment workouts or fad diets.',
+        badge1: '✓ Warsaw 1-on-1 & Home/Travel PT',
+        badge2: '✓ Calorie Breakdowns & Full Meal Plans',
+        badge3: '✓ Flexible Packages & Bundles',
+        heroPrimaryCta: 'Book Free Discovery Call',
+        heroSecondaryCta: 'Explore Plans & Pricing',
+        heroCardTag: 'The Also Feel Good Method',
+        heroCardStep1Title: '1. Strength That Energizes',
+        heroCardStep1Desc: 'Intro sessions, 1-on-1 coaching, monthly packs, or travel sessions across Warsaw.',
+        heroCardStep2Title: '2. Nutrition From Breakdown to Full Plan',
+        heroCardStep2Desc: 'Start with a fast 149 zł calorie & macro breakdown or a complete 299 zł custom meal plan.',
+        heroCardStep3Title: '3. Steady Progress & Real Support',
+        heroCardStep3Desc: 'Clear guidance and practical check-ins that fit busy workweeks without burnout.',
+        heroCardFooterLeft: '📍 Warsaw & Online Coaching',
+        heroCardFooterRight: 'Try Macro Estimator →',
+        plansEyebrow: 'Warsaw Pricing & Packages',
+        plansTitle: 'Training, Nutrition & Bundles',
+        plansSubtitle: 'Pick an intro or single Warsaw session, a monthly package or home/travel training, a standalone calorie & macro breakdown, a full custom meal plan, or a bundle.',
+        planTabAll: 'All',
+        planTabTraining: 'Personal Training',
+        planTabNutrition: 'Nutrition & Meal Plans',
+        planTabBundle: 'Bundles',
+        choosePlanBtn: 'Choose Plan →',
+        calcEyebrow: 'Free Nutrition Tool',
+        calcTitle: 'Daily Calorie & Macro Estimator',
+        calcSubtitle: 'Get a quick starting estimate for your daily calories, protein, carbs, and fats—then choose a Calorie & Macro Breakdown or a Full Custom Meal Plan.',
+        calcGoalLabel: '1. Your Primary Goal',
+        goalLose: 'Lose Fat',
+        goalMaintain: 'Maintain & Energize',
+        goalBuild: 'Build Muscle',
+        calcWeightLabel: '2. Current Weight (kg)',
+        calcActivityLabel: '3. Weekly Movement & Activity',
+        actLight: 'Lightly active (desk job + 1–2 walks/workouts)',
+        actModerate: 'Moderately active (3–4 workouts/week + daily steps)',
+        actHigh: 'Very active (5+ training sessions or active job)',
+        calcResultEyebrow: 'Your Estimated Daily Targets',
+        calcGoalNoteLose: 'A gentle, sustainable calorie deficit to lose fat without feeling exhausted.',
+        calcGoalNoteMaintain: 'Balanced energy to feel strong, focused, and satisfied all day.',
+        calcGoalNoteBuild: 'A clean surplus with high protein to support lean muscle recovery.',
+        macroProtein: 'Protein',
+        macroCarbs: 'Carbs',
+        macroFuel: 'Energy & focus',
+        macroFats: 'Fats',
+        macroHormones: 'Hormones & health',
+        calcApplyBtn: 'Request a Custom Meal Plan for These Targets',
+        aboutBadge: 'Why “Also Feel Good”?',
+        aboutQuote: '“Looking stronger is great—waking up with steady energy, sleeping better, and enjoying food without guilt is the real win.”',
+        aboutLocationNote: 'Serving clients across Warsaw (intro, single, 4x/8x monthly packages, and home/on-location/travel sessions) plus remote nutrition plans.',
+        aboutHeading: 'Fitness that supports your life, not takes it over',
+        aboutBody: 'Too many fitness plans rely on extreme restriction, exhausting workouts, and an “all-or-nothing” mindset that burns you out after three weeks. Whether you want a quick calorie & macro roadmap, a full recipe-backed meal plan, or hands-on Warsaw training, we keep things realistic and sustainable.',
+        phil1Title: 'Smart Progression',
+        phil1Desc: 'Technique first, steady strength gains, and zero ego lifting.',
+        phil2Title: 'Flexible Nutrition',
+        phil2Desc: 'Choose a fast calorie & macro breakdown or a full custom meal plan—no banned foods.',
+        phil3Title: 'Real Accountability',
+        phil3Desc: 'Direct support via WhatsApp or Email to keep your habits moving forward.',
+        blogEyebrow: 'Articles, Recipes & Guides',
+        blogTitle: 'The Feel Good Journal',
+        blogSubtitle: 'Practical training advice, quick high-protein meal ideas, and sustainable habit guides to help you feel your best every day.',
+        blogTabAll: 'All Posts',
+        blogTabTraining: 'Training Tips',
+        blogTabNutrition: 'Nutrition & Recipes',
+        blogTabMindset: 'Mindset & Habits',
+        noPostsTitle: 'No articles matched your search',
+        noPostsDesc: 'Try another keyword or view all articles in The Feel Good Journal.',
+        resetBlogBtn: 'Show All Articles',
+        readArticleBtn: 'Read Article →',
+        modalBackBtn: '← Back to Journal',
+        modalCtaTitle: 'Want help applying this to your routine?',
+        modalCtaSub: 'Let’s pick the right training session, breakdown, or meal plan for you.',
+        modalCtaBtn: 'Book a Consultation →',
+        bookEyebrow: 'Free Discovery Call / Inquiry',
+        bookTitle: 'Let’s Build Your Personal Plan',
+        bookDesc: 'Tell me which training option, calorie breakdown, meal plan, or bundle caught your eye. Send your inquiry via WhatsApp or Email for a personal reply within 24 hours.',
+        bookLocLabel: 'Warsaw Training & Nutrition',
+        bookLocValue: 'Studio/Gym, Home/Travel in Warsaw & Online',
+        bookLangLabel: 'Coaching Languages',
+        bookQuickHint: 'Have a quick question before booking?',
+        bookDirectWa: 'Message on WhatsApp',
+        formNameLabel: 'Your Name *',
+        formContactLabel: 'Email or WhatsApp Number *',
+        formServiceLabel: 'Choose Service / Package *',
+        formGoalLabel: 'Main Goal & Format',
+        formGoal1: 'Sustainable fat loss & feeling lighter',
+        formGoal2: 'Building strength, tone & confidence',
+        formGoal3: 'More daily energy, better habits & meal structure',
+        formGoal4: 'Complete beginner — learning safe gym/home training',
+        formNotesLabel: 'Tell me about your Warsaw district, schedule, food preferences, or goals (optional)',
+        submitWaBtn: 'Send via WhatsApp',
+        submitEmailBtn: 'Send via Email',
+        confirmTitle: 'Your inquiry is ready!',
+        confirmSubtitle: 'Your message has been prepared below. If your WhatsApp or Email app didn’t open automatically, click one of the direct buttons or copy the text:',
+        confirmOpenWa: 'Open WhatsApp',
+        confirmOpenEmail: 'Open Email App',
+        copyMsgBtn: '📋 Copy Text',
+        confirmBackBtn: '← Edit form details',
+        footerSummary: 'Warsaw personal training, calorie & macro breakdowns, full custom meal plans, and practical wellness writing. Built to help you train smarter and feel good.',
+        footerLinksTitle: 'Explore',
+        footerConnectTitle: 'Warsaw & Online',
+        footerAvail: 'In-person training in Warsaw (intro, single, 4x/8x packs & home/travel) + custom nutrition plans.',
+        footerRights: 'All rights reserved.',
+        toastPlanSelected: 'Selected that option in the consultation form below!',
+        toastMacrosApplied: 'Your calorie & macro targets were added to the form!',
+        toastCopied: 'Message copied to clipboard!'
+      },
+      pl: {
+        topBanner: 'Treningi w Warszawie (Wstępny, 1-na-1, Dom/Dojazd) + Rozpiska Kalorii i Jadłospisy',
+        topBannerCta: 'Umów bezpłatną konsultację →',
+        brandSubtitle: 'Trening • Dieta • Dobrostan',
+        navPlans: 'Oferta i Cennik',
+        navMeals: 'Dieta i Jadłospisy',
+        navCalculator: 'Kalkulator',
+        navBlog: 'Blog',
+        navBook: 'Umów Konsultację',
+        headerCta: 'Zacznij Swój Plan',
+        heroLocationBadge: 'Warszawa (1-na-1, Dom/Dojazd) oraz Plany Żywieniowe',
+        heroTitle: 'Trenuj Mądrzej, Jedz Lepiej i Po Prostu Czuj Się Dobrze.',
+        heroSubtitle: 'Zrównoważone treningi personalne w Warszawie, szybkie rozpiski kalorii i makro oraz pełne indywidualne jadłospisy dopasowane do Twojego życia — bez skrajnych wyrzeczeń i diet cud.',
+        badge1: '✓ Treningi w Warszawie i z Dojazdem',
+        badge2: '✓ Rozpiska Kalorii i Pełne Jadłospisy',
+        badge3: '✓ Pakiety Miesięczne i Zestawy',
+        heroPrimaryCta: 'Bezpłatna Rozmowa Wstępna',
+        heroSecondaryCta: 'Zobacz Ofertę i Cennik',
+        heroCardTag: 'Metoda Also Feel Good',
+        heroCardStep1Title: '1. Siła, która dodaje energii',
+        heroCardStep1Desc: 'Trening wstępny, pojedyncze sesje, pakiety 4x/8x w miesiącu lub trening z dojazdem.',
+        heroCardStep2Title: '2. Od Rozpiski Makro po Pełny Jadłospis',
+        heroCardStep2Desc: 'Wybierz samą rozpiskę kalorii i makro (149 zł) albo pełny jadłospis z przepisami (299 zł).',
+        heroCardStep3Title: '3. Realne Wsparcie i Progres',
+        heroCardStep3Desc: 'Jasne zasady, proste zamienniki i regularne wsparcie pasujące do zabieganego tygodnia.',
+        heroCardFooterLeft: '📍 Warszawa i Współpraca Online',
+        heroCardFooterRight: 'Sprawdź Kalkulator Makro →',
+        plansEyebrow: 'Cennik Warszawa',
+        plansTitle: 'Treningi, Dieta i Pakiety',
+        plansSubtitle: 'Wybierz trening wstępny lub pojedynczy, pakiet miesięczny albo trening z dojazdem, samą rozpiskę kalorii i makro, pełny jadłospis lub pakiet łączony.',
+        planTabAll: 'Wszystkie',
+        planTabTraining: 'Trening Personalny',
+        planTabNutrition: 'Dieta i Jadłospisy',
+        planTabBundle: 'Pakiety Łączone',
+        choosePlanBtn: 'Wybierz opcję →',
+        calcEyebrow: 'Darmowe Narzędzie',
+        calcTitle: 'Kalkulator Kalorii i Makroskładników',
+        calcSubtitle: 'Oblicz orientacyjne zapotrzebowanie na kalorie, białko, węglowodany i tłuszcze — a następnie zamów samą rozpiskę makro lub pełny jadłospis.',
+        calcGoalLabel: '1. Twój główny cel',
+        goalLose: 'Redukcja tkanki tłuszczowej',
+        goalMaintain: 'Utrzymanie i energia',
+        goalBuild: 'Budowa mięśni',
+        calcWeightLabel: '2. Aktualna masa ciała (kg)',
+        calcActivityLabel: '3. Aktywność w ciągu tygodnia',
+        actLight: 'Lekka aktywność (praca biurowa + 1–2 spacery/treningi)',
+        actModerate: 'Umiarkowana aktywność (3–4 treningi/tydz. + spacery)',
+        actHigh: 'Wysoka aktywność (5+ treningów lub praca fizyczna)',
+        calcResultEyebrow: 'Szacowane Dzienne Zapotrzebowanie',
+        calcGoalNoteLose: 'Łagodny, zrównoważony deficyt pozwalający chudnąć bez uczucia ciągłego głodu.',
+        calcGoalNoteMaintain: 'Zbilansowana energia, aby czuć się silnie i lekko przez cały dzień.',
+        calcGoalNoteBuild: 'Lekka nadwyżka z odpowiednią ilością białka wspierająca regenerację.',
+        macroProtein: 'Białko',
+        macroCarbs: 'Węglowodany',
+        macroFuel: 'Energia i koncentracja',
+        macroFats: 'Tłuszcze',
+        macroHormones: 'Hormony i zdrowie',
+        calcApplyBtn: 'Zamów jadłospis pod te wartości',
+        aboutBadge: 'Dlaczego „Also Feel Good”?',
+        aboutQuote: '„Lepsza sylwetka jest super — ale budzenie się z energią, lepszy sen i jedzenie bez wyrzutów sumienia to prawdziwy sukces.”',
+        aboutLocationNote: 'Treningi w Warszawie (wstępny, pojedynczy, pakiety 4x/8x oraz w domu lub z dojazdem do klienta) oraz plany żywieniowe.',
+        aboutHeading: 'Trening, który wspiera Twoje życie, a nie nim rządzi',
+        aboutBody: 'Zbyt wiele planów opiera się na skrajnych wyrzeczeniach i podejściu „wszystko albo nic”, które wypala po trzech tygodniach. Niezależnie od tego, czy potrzebujesz szybkiej rozpiski kalorii i makro, pełnego jadłospisu z listą zakupów, czy treningów w Warszawie — stawiamy na rozsądek i trwałe nawyki.',
+        phil1Title: 'Mądry progres',
+        phil1Desc: 'Najpierw technika, stopniowy wzrost siły i zero niepotrzebnego ryzyka.',
+        phil2Title: 'Elastyczne żywienie',
+        phil2Desc: 'Szybka rozpiska makro albo pełny jadłospis z przepisami — bez listy zakazanych produktów.',
+        phil3Title: 'Prawdziwe wsparcie',
+        phil3Desc: 'Wygodny kontakt przez WhatsApp lub E-mail, aby utrzymać regularność.',
+        blogEyebrow: 'Artykuły, Przepisy i Poradniki',
+        blogTitle: 'The Feel Good Journal',
+        blogSubtitle: 'Praktyczne wskazówki treningowe, szybkie przepisy bogate w białko i poradniki budowania zdrowych nawyków.',
+        blogTabAll: 'Wszystkie wpisy',
+        blogTabTraining: 'Trening',
+        blogTabNutrition: 'Dieta i Przepisy',
+        blogTabMindset: 'Nawyki i Głowa',
+        noPostsTitle: 'Nie znaleziono wpisów dla tej frazy',
+        noPostsDesc: 'Spróbuj innego słowa kluczowego lub wyświetl wszystkie artykuły.',
+        resetBlogBtn: 'Pokaż wszystkie wpisy',
+        readArticleBtn: 'Czytaj artykuł →',
+        modalBackBtn: '← Wróć do bloga',
+        modalCtaTitle: 'Chcesz wdrożyć to u siebie z moim wsparciem?',
+        modalCtaSub: 'Wybierz trening, rozpiskę kalorii, pełny jadłospis lub pakiet łączony.',
+        modalCtaBtn: 'Umów konsultację →',
+        bookEyebrow: 'Bezpłatna Rozmowa / Kontakt',
+        bookTitle: 'Stwórzmy Twój Indywidualny Plan',
+        bookDesc: 'Zaznacz interesujący Cię trening, rozpiskę makro, jadłospis lub pakiet. Wyślij zgłoszenie przez WhatsApp lub E-mail — odpowiadam w ciągu 24 godzin.',
+        bookLocLabel: 'Treningi i Dieta',
+        bookLocValue: 'Warszawa (Studio, Dom / Dojazd) oraz Online',
+        bookLangLabel: 'Języki współpracy',
+        bookQuickHint: 'Masz szybkie pytanie przed rezerwacją?',
+        bookDirectWa: 'Napisz na WhatsApp',
+        formNameLabel: 'Twoje imię *',
+        formContactLabel: 'E-mail lub numer WhatsApp *',
+        formServiceLabel: 'Wybierz usługę lub pakiet *',
+        formGoalLabel: 'Główny cel i forma współpracy',
+        formGoal1: 'Zdrowa redukcja i lekkość na co dzień',
+        formGoal2: 'Budowa siły, jędrności i pewności siebie',
+        formGoal3: 'Więcej energii, lepsze nawyki i struktura posiłków',
+        formGoal4: 'Początkujący — nauka bezpiecznego treningu od podstaw',
+        formNotesLabel: 'Napisz o dzielnicy w Warszawie, grafiku, preferencjach kulinarnych lub celach (opcjonalnie)',
+        submitWaBtn: 'Wyślij przez WhatsApp',
+        submitEmailBtn: 'Wyślij przez E-mail',
+        confirmTitle: 'Twoja wiadomość jest gotowa!',
+        confirmSubtitle: 'Poniżej znajduje się treść zgłoszenia. Jeśli WhatsApp lub poczta nie otworzyły się automatycznie, kliknij przycisk lub skopiuj treść:',
+        confirmOpenWa: 'Otwórz WhatsApp',
+        confirmOpenEmail: 'Otwórz Poczta E-mail',
+        copyMsgBtn: '📋 Kopiuj treść',
+        confirmBackBtn: '← Edytuj formularz',
+        footerSummary: 'Treningi personalne w Warszawie, rozpiski kalorii i makro, pełne indywidualne jadłospisy oraz praktyczne artykuły o zdrowym stylu życia.',
+        footerLinksTitle: 'Nawigacja',
+        footerConnectTitle: 'Warszawa i Online',
+        footerAvail: 'Treningi w Warszawie (wstępny, pojedynczy, pakiety 4x/8x i z dojazdem) + plany żywieniowe.',
+        footerRights: 'Wszelkie prawa zastrzeżone.',
+        toastPlanSelected: 'Wybrano tę opcję w formularzu poniżej!',
+        toastMacrosApplied: 'Dodano Twoje kalorie i makro do formularza!',
+        toastCopied: 'Skopiowano treść wiadomości!'
+      }
+    };
+
+    // =========================================================================
+    // DROPDOWN OPTIONS FOR CONSULTATION FORM (Syncs with active language)
+    // =========================================================================
+    const planDropdownOptions = [
+      {
+        id: 'discovery-call',
+        en: 'Free 15-Min Discovery Call (Not sure yet — let’s chat!)',
+        pl: 'Bezpłatna rozmowa wstępna 15 min (Dobierzemy najlepszą opcję)'
+      },
+      {
+        id: 'pt-intro',
+        en: 'Intro / Trial Session — Warsaw (120 zł / 60 min)',
+        pl: 'Trening wstępny / próbny — Warszawa (120 zł / 60 min)'
+      },
+      {
+        id: 'pt-single',
+        en: 'Single 1-on-1 Session — Warsaw (190 zł / 60 min)',
+        pl: 'Pojedynczy trening 1-na-1 — Warszawa (190 zł / 60 min)'
+      },
+      {
+        id: 'pt-pack-4',
+        en: 'Monthly Package — 4 Sessions / Month, 1x/week (680 zł)',
+        pl: 'Pakiet miesięczny — 4 treningi / mies., 1x/tydz. (680 zł)'
+      },
+      {
+        id: 'pt-pack-8',
+        en: 'Monthly Package — 8 Sessions / Month, 2x/week (1,280 zł)',
+        pl: 'Pakiet miesięczny — 8 treningów / mies., 2x/tydz. (1 280 zł)'
+      },
+      {
+        id: 'pt-travel',
+        en: 'Home / On-Location / Travel Training — Warsaw (240 zł)',
+        pl: 'Trening w domu / w plenerze / z dojazdem — Warszawa (240 zł)'
+      },
+      {
+        id: 'calorie-breakdown',
+        en: 'Calorie & Macro Breakdown (149 zł)',
+        pl: 'Rozpiska kalorii i makroskładników (149 zł)'
+      },
+      {
+        id: 'meal-plan-full',
+        en: 'Full Custom Diet & Meal Plan (299 zł)',
+        pl: 'Pełny indywidualny jadłospis i plan żywieniowy (299 zł)'
+      },
+      {
+        id: 'bundle-breakdown',
+        en: 'Bundle: 4 Sessions + Calorie & Macro Breakdown (790 zł)',
+        pl: 'Pakiet: 4 treningi + Rozpiska kalorii i makro (790 zł)'
+      },
+      {
+        id: 'bundle-full-plan',
+        en: 'Bundle: 8 Sessions + Full Custom Meal Plan (1,490 zł)',
+        pl: 'Pakiet: 8 treningów + Pełny jadłospis (1 490 zł)'
+      }
+    ];
+
+    // =========================================================================
+    // COACHING, NUTRITION & BUNDLE PACKAGES (Edit prices or text anytime)
+    // =========================================================================
+    const coachingPlans = [
+      {
+        id: 'pt-intro',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Warsaw Intro • 60 min', pl: 'Wstępny • Warszawa • 60 min' },
+        title: { en: 'Intro / Trial Session', pl: 'Trening Wstępny / Próbny' },
+        price: { en: '120 zł', pl: '120 zł' },
+        desc: {
+          en: 'Lower-friction first session in Warsaw to assess movement, experience coaching style, and map out realistic goals.',
+          pl: 'Pierwszy trening w Warszawie w przystępnej cenie — ocena ruchu, poznanie stylu pracy i ustalenie planu.'
+        },
+        features: {
+          en: [
+            '60-minute 1-on-1 session in Warsaw',
+            'Movement screen & goal consultation',
+            'Safe technique introduction',
+            'No long-term lock-in required'
+          ],
+          pl: [
+            '60 minut treningu 1-na-1 w Warszawie',
+            'Przegląd ruchu i rozmowa o celach',
+            'Bezpieczne wprowadzenie do techniki',
+            'Bez zobowiązań na start'
+          ]
+        }
+      },
+      {
+        id: 'pt-single',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Warsaw 1-on-1 • 60 min', pl: '1-na-1 • Warszawa • 60 min' },
+        title: { en: 'Single 1-on-1 Session', pl: 'Pojedynczy Trening Personalny' },
+        price: { en: '190 zł', pl: '190 zł' },
+        desc: {
+          en: 'Individual 60-minute personal training in Warsaw focused on strength, posture, conditioning, and confidence.',
+          pl: 'Indywidualny trening personalny 60 min w Warszawie nastawiony na siłę, sylwetkę, sprawność i pewność siebie.'
+        },
+        features: {
+          en: [
+            'Full 60-minute guided 1-on-1 workout',
+            'Real-time form & posture coaching',
+            'Scaled to your energy & recovery',
+            'Flexible single-session booking'
+          ],
+          pl: [
+            'Pełne 60 minut prowadzonego treningu 1-na-1',
+            'Korekta techniki i postawy na bieżąco',
+            'Dopasowanie do samopoczucia danego dnia',
+            'Wygodne umawianie pojedynczych sesji'
+          ]
+        }
+      },
+      {
+        id: 'pt-pack-4',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Monthly • 1x / Week', pl: 'Miesięczny • 1x / Tydzień' },
+        title: { en: 'Monthly Package — 4 Sessions', pl: 'Pakiet Miesięczny — 4 Treningi' },
+        price: { en: '680 zł', pl: '680 zł' },
+        desc: {
+          en: 'Four 60-minute sessions per month (170 zł/session) ideal for building consistency alongside busy work or travel.',
+          pl: 'Cztery treningi po 60 min w miesiącu (170 zł/sesja) — świetny rytm przy napiętym grafiku.'
+        },
+        features: {
+          en: [
+            '4 x 60-minute Warsaw sessions / month',
+            'Structured monthly training progression',
+            'Guidance for solo movement days',
+            'Direct WhatsApp check-in support'
+          ],
+          pl: [
+            '4 x 60 min treningów w Warszawie / mies.',
+            'Przemyślany progres na cały miesiąc',
+            'Wskazówki na pozostałe dni tygodnia',
+            'Kontakt i wsparcie przez WhatsApp'
+          ]
+        }
+      },
+      {
+        id: 'pt-pack-8',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Monthly • 2x / Week', pl: 'Miesięczny • 2x / Tydzień' },
+        title: { en: 'Monthly Package — 8 Sessions', pl: 'Pakiet Miesięczny — 8 Treningów' },
+        price: { en: '1,280 zł', pl: '1 280 zł' },
+        desc: {
+          en: 'Train twice a week in Warsaw (160 zł/session) for steady strength gains, body recomposition, and strong habits.',
+          pl: 'Trenuj 2 razy w tygodniu w Warszawie (160 zł/sesja) dla wyraźnego progresu siły, sylwetki i nawyków.'
+        },
+        features: {
+          en: [
+            '8 x 60-minute Warsaw sessions / month',
+            'Twice-weekly coaching momentum',
+            'Progress tracking & exercise updates',
+            'Priority scheduling & WhatsApp support'
+          ],
+          pl: [
+            '8 x 60 min treningów w Warszawie / mies.',
+            'Stałe tempo dwa razy w tygodniu',
+            'Śledzenie postępów i modyfikacje planu',
+            'Priorytet terminów i wsparcie WhatsApp'
+          ]
+        }
+      },
+      {
+        id: 'pt-travel',
+        category: 'training',
+        featured: false,
+        badge: { en: 'Home / Travel • Warsaw', pl: 'Dom / Dojazd • Warszawa' },
+        title: { en: 'Home / On-Location / Travel Training', pl: 'Trening w Domu lub z Dojazdem' },
+        price: { en: '240 zł', pl: '240 zł' },
+        desc: {
+          en: 'Personal training brought to your home, apartment, or chosen Warsaw location/park so commuting never gets in the way.',
+          pl: 'Trening personalny w Twoim domu, mieszkaniu lub wybranym punkcie w Warszawie — bez tracenia czasu na dojazdy.'
+        },
+        features: {
+          en: [
+            'On-location or travel session in Warsaw',
+            'Bodyweight, bands/portable gear or home setup',
+            'Tailored to your living space & schedule',
+            'Ideal for busy parents or remote workers'
+          ],
+          pl: [
+            'Dojazd pod wskazany adres lub lokalizację w Warszawie',
+            'Trening z masą ciała, sprzętem domowym lub akcesoriami',
+            'Dopasowanie do przestrzeni i Twojego dnia',
+            'Wygoda przy pracy zdalnej lub obowiązkach domowych'
+          ]
+        }
+      },
+      {
+        id: 'calorie-breakdown',
+        category: 'nutrition',
+        featured: false,
+        badge: { en: 'Nutrition • Fast Diagnostic', pl: 'Dieta • Szybka Rozpiska' },
+        title: { en: 'Calorie & Macro Breakdown', pl: 'Rozpiska Kalorii i Makroskładników' },
+        price: { en: '149 zł', pl: '149 zł' },
+        desc: {
+          en: 'Clear, practical numbers without rigid daily menus: exact calories, protein/carbs/fats split, and food swap rules.',
+          pl: 'Konkretne wyliczenia bez sztywnego narzucania każdego posiłku: kalorie, białko, tłuszcze, węglowodany i zasady zamiany produktów.'
+        },
+        features: {
+          en: [
+            'Personalized calorie & macro targets',
+            'Protein, carb & fat guidelines for your goal',
+            'Simple portion & everyday food swap rules',
+            'Delivered clearly so you can start right away'
+          ],
+          pl: [
+            'Indywidualne zapotrzebowanie kaloryczne i makro',
+            'Podział na białko, węglowodany i tłuszcze pod cel',
+            'Praktyczne zasady porcji i łatwych zamienników',
+            'Szybkie wdrożenie w codziennym jedzeniu'
+          ]
+        }
+      },
+      {
+        id: 'meal-plan-full',
+        category: 'nutrition',
+        featured: false,
+        badge: { en: 'Nutrition • Full Custom Plan', pl: 'Dieta • Pełny Jadłospis' },
+        title: { en: 'Full Custom Diet & Meal Plan', pl: 'Pełny Indywidualny Jadłospis' },
+        price: { en: '299 zł', pl: '299 zł' },
+        desc: {
+          en: 'Complete tailored meal plan with easy recipes, shopping guide, portion tips, and check-in adjustments.',
+          pl: 'Kompletny, spersonalizowany jadłospis z prostymi przepisami, listą zakupów, wskazówkami porcji i korektą.'
+        },
+        features: {
+          en: [
+            'Custom daily meals matched to calories & macros',
+            'Practical, tasty recipes with everyday ingredients',
+            'Organized shopping & meal-prep guide',
+            'Portion guidance + 1 check-in adjustment'
+          ],
+          pl: [
+            'Dopasowane posiłki na każdy dzień pod Twoje makro',
+            'Smaczne, proste przepisy z dostępnych produktów',
+            'Przejrzysta lista zakupów i ułatwienia w kuchni',
+            'Wskazówki porcji + korekta po sprawdzeniu w praktyce'
+          ]
+        }
+      },
+      {
+        id: 'bundle-breakdown',
+        category: 'bundle',
+        featured: false,
+        badge: { en: 'Bundle • Training + Macros', pl: 'Zestaw • Trening + Makro' },
+        title: { en: '4 Sessions + Calorie & Macro Breakdown', pl: '4 Treningi + Rozpiska Kalorii i Makro' },
+        price: { en: '790 zł', pl: '790 zł' },
+        desc: {
+          en: 'Four monthly Warsaw training sessions paired with a personalized calorie & macro breakdown to align workouts with nutrition.',
+          pl: 'Cztery treningi w Warszawie w miesiącu połączone z indywidualną rozpiską kalorii i makroskładników.'
+        },
+        features: {
+          en: [
+            '4 x 60-minute Warsaw training sessions',
+            'Full Calorie & Macro Breakdown included',
+            'Practical food swap & portion guidelines',
+            'Save vs. booking separately'
+          ],
+          pl: [
+            '4 x 60 min treningów w Warszawie',
+            'Rozpiska kalorii i makro w pakiecie',
+            'Proste zasady łączenia posiłków i porcji',
+            'Korzystniej niż zamawiając osobno'
+          ]
+        }
+      },
+      {
+        id: 'bundle-full-plan',
+        category: 'bundle',
+        featured: true,
+        badge: { en: 'Most Popular • Complete Bundle', pl: 'Najczęściej Wybierany • Zestaw' },
+        title: { en: '8 Sessions + Full Custom Meal Plan', pl: '8 Treningów + Pełny Jadłospis' },
+        price: { en: '1,490 zł', pl: '1 490 zł' },
+        desc: {
+          en: 'Eight Warsaw personal training sessions plus a full custom meal plan, shopping guide, and check-ins.',
+          pl: 'Osiem treningów personalnych w Warszawie oraz pełny indywidualny jadłospis z listą zakupów i korektami.'
+        },
+        features: {
+          en: [
+            '8 x 60-minute Warsaw training sessions',
+            'Full Custom Diet & Meal Plan with recipes',
+            'Shopping list, portion guide & check-in tweaks',
+            'Comprehensive training + nutrition structure'
+          ],
+          pl: [
+            '8 x 60 min treningów w Warszawie',
+            'Pełny indywidualny jadłospis z przepisami',
+            'Lista zakupów, wskazówki porcji i korekty',
+            'Spójne połączenie treningu i żywienia'
+          ]
+        }
+      }
+    ];
+
+    // =========================================================================
+    // BLOG POSTS ARRAY ("THE FEEL GOOD JOURNAL")
+    // =========================================================================
+    // HOW TO ADD A NEW BLOG POST ANYTIME:
+    // 1. Copy one of the { id: ..., category: ..., ... } objects below.
+    // 2. Paste it at the top of the `blogPosts` array and give it a unique `id`.
+    // 3. Choose `category`: 'training', 'nutrition', or 'mindset'.
+    // 4. Fill in the `en` and `pl` title, excerpt, and `paragraphs` array!
+    // =========================================================================
+    const blogPosts = [
+      {
+        id: 1,
+        category: 'training',
+        readTime: { en: '4 min read', pl: '4 min czytania' },
+        date: '2026-11-28',
+        title: {
+          en: 'How to Build a Sustainable Workout Routine When You Have a Busy Schedule',
+          pl: 'Jak zbudować trwały nawyk treningowy, gdy masz bardzo napięty grafik'
+        },
+        excerpt: {
+          en: 'You don’t need 90 minutes in the gym six days a week. Here is how focused sessions deliver better long-term results.',
+          pl: 'Nie potrzebujesz 90 minut na siłowni sześć razy w tygodniu. Zobacz, jak przemyślane treningi dają lepsze efekty.'
+        },
+        paragraphs: {
+          en: [
+            'The biggest mistake busy professionals make when starting a fitness journey is designing a routine for their ideal week rather than their real week. When work gets hectic, an overambitious schedule is the first thing to collapse.',
+            'Instead, anchor your week around consistent strength sessions—whether at a gym, at home, or with travel/on-location coaching in Warsaw. Focus on big, rewarding compound movements that train multiple muscle groups and leave you energized.',
+            'Consistency over months beats intensity for two weeks every single time.'
+          ],
+          pl: [
+            'Najczęstszym błędem zabieganych osób jest układanie planu pod idealny tydzień zamiast pod realny grafik. Gdy w pracy pojawia się więcej obowiązków, zbyt wymagający plan upada jako pierwszy.',
+            'Zamiast tego oprzyj tydzień na regularnych treningach siłowych — w studiu, w domu lub z dojazdem w Warszawie. Skup się na wielostawowych ćwiczeniach, które wzmacniają całe ciało i dodają energii.',
+            'Regularność przez kolejne miesiące zawsze wygrywa z intensywnym zrywem na dwa tygodnie.'
+          ]
+        }
+      },
+      {
+        id: 2,
+        category: 'nutrition',
+        readTime: { en: '5 min read', pl: '5 min czytania' },
+        date: '2026-11-19',
+        title: {
+          en: 'Calorie Breakdown vs. Full Meal Plan: Which One Fits You Best?',
+          pl: 'Rozpiska kalorii i makro czy pełny jadłospis — co wybrać na start?'
+        },
+        excerpt: {
+          en: 'Both work great—here is how to decide whether flexible calorie & macro targets or structured recipes suit your week better.',
+          pl: 'Oba podejścia działają świetnie — sprawdź, kiedy lepiej sprawdzi się sama rozpiska makro, a kiedy gotowy jadłospis.'
+        },
+        paragraphs: {
+          en: [
+            'A Calorie & Macro Breakdown gives you clear daily targets and smart food swap rules if you already enjoy cooking or eating out and simply want structure around protein, energy, and portions.',
+            'A Full Custom Diet & Meal Plan goes a step further with tailored meals, recipes, a clear shopping list, and portion guidance—ideal when you want decision fatigue removed from your kitchen.',
+            'Whichever option you pick, the best nutrition plan is one you can follow comfortably on ordinary, imperfect days.'
+          ],
+          pl: [
+            'Rozpiska kalorii i makro daje Ci jasne dzienne widełki oraz zasady zamiany produktów, jeśli lubisz komponować posiłki po swojemu lub często jesz na mieście i potrzebujesz konkretnych ram.',
+            'Pełny indywidualny jadłospis to gotowe posiłki dopasowane pod Twój cel, proste przepisy, lista zakupów i wskazówki porcji — świetny wybór, gdy chcesz zdjąć z siebie codzienne wymyślanie, co zjeść.',
+            'Niezależnie od wyboru, najlepszy plan żywieniowy to taki, który da się utrzymać także w zwykły, zabiegany dzień.'
+          ]
+        }
+      },
+      {
+        id: 3,
+        category: 'mindset',
+        readTime: { en: '4 min read', pl: '4 min czytania' },
+        date: '2026-11-10',
+        title: {
+          en: 'Why Feeling Good Beats Chasing Perfection',
+          pl: 'Dlaczego dobre samopoczucie wygrywa z pogonią za perfekcją'
+        },
+        excerpt: {
+          en: 'One restaurant dinner or missed workout never ruins your progress. Learn how flexible habits create lasting results.',
+          pl: 'Jedna kolacja na mieście czy opuszczony trening nigdy nie przekreślają efektów. Zobacz, jak elastyczne nawyki budują trwałe wyniki.'
+        },
+        paragraphs: {
+          en: [
+            'Many people quit healthy habits because they believe one slice of cake or a shifted workout means they have “fallen off track.” That all-or-nothing trap turns wellness into stress.',
+            'At Also Feel Good, we focus on steady progress: nourishing meals most of the time, smart training, and room for real life without guilt.',
+            'When you measure progress by steady energy, better sleep, and feeling good in your body, healthy habits stick for the long run.'
+          ],
+          pl: [
+            'Wiele osób porzuca zdrowe nawyki, ponieważ uważa, że kawałek ciasta lub przesunięty trening oznaczają porażkę. Myślenie „wszystko albo nic” zamienia dbanie o siebie w źródło stresu.',
+            'W Also Feel Good stawiamy na spokojny progres: odżywcze posiłki na co dzień, mądry trening i miejsce na normalne życie bez wyrzutów sumienia.',
+            'Gdy miarą sukcesu jest dobra energia, lepszy sen i świetne samopoczucie, zdrowe nawyki zostają na długo.'
+          ]
+        }
+      }
+    ];
+
+    // =========================================================================
+    // LANGUAGE SWITCHER
+    // =========================================================================
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnPl = document.getElementById('btn-lang-pl');
+      if (lang === 'en') {
+        btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+        btnPl.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all text-ink-muted hover:text-violetbrand-dark cursor-pointer';
+      } else {
+        btnPl.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+        btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all text-ink-muted hover:text-violetbrand-dark cursor-pointer';
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+
+      document.getElementById('blog-search-input').placeholder = lang === 'en'
+        ? 'Search articles or recipes...'
+        : 'Szukaj artykułów lub przepisów...';
+      document.getElementById('client-name').placeholder = lang === 'en' ? 'e.g. Maja Nowak' : 'np. Maja Nowak';
+      document.getElementById('client-notes').placeholder = lang === 'en'
+        ? 'e.g. Warsaw Bielany/Śródmieście, 3 workouts/week, prefer quick meals...'
+        : 'np. Warszawa Bielany/Śródmieście, 3 treningi/tydz., szybkie posiłki...';
+
+      updatePlanDropdownLanguage();
+      renderPlans();
+      updateMacroEstimate();
+      renderBlogPosts();
+    }
+
+    function updatePlanDropdownLanguage() {
+      const select = document.getElementById('plan-select');
+      if (!select) return;
+      const prevValue = select.value;
+      select.innerHTML = planDropdownOptions.map((opt) => `
+        <option value="${opt.id}">${opt[currentLang]}</option>
+      `).join('');
+      if (prevValue) {
+        select.value = prevValue;
+      }
+    }
+
+    // =========================================================================
+    // RENDER COACHING, NUTRITION & BUNDLE PLANS
+    // =========================================================================
+    function renderPlans() {
+      const grid = document.getElementById('plans-grid');
+      const filtered = currentPlanFilter === 'all'
+        ? coachingPlans
+        : coachingPlans.filter((p) => p.category === currentPlanFilter);
+
+      grid.innerHTML = filtered.map((plan) => `
+        <div class="rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all hover:-translate-y-1 ${
+          plan.featured
+            ? 'bg-violetbrand-dark text-white border-2 border-aqua shadow-brand-lg'
+            : 'bg-white text-ink border border-surface-line shadow-brand'
+        }">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-[11px] font-heading font-bold uppercase tracking-wider px-3 py-1 rounded-full ${
+                plan.featured
+                  ? 'bg-aqua-mid text-white'
+                  : 'bg-violetbrand-mist text-violetbrand'
+              }">
+                ${plan.badge[currentLang]}
+              </span>
+            </div>
+
+            <h3 class="font-heading font-bold text-xl sm:text-2xl mb-2 ${plan.featured ? 'text-white' : 'text-violetbrand-dark'}">
+              ${plan.title[currentLang]}
+            </h3>
+
+            <div class="font-heading font-extrabold text-2xl sm:text-3xl mb-3 ${plan.featured ? 'text-aqua' : 'text-violetbrand'}">
+              ${plan.price[currentLang]}
+            </div>
+
+            <p class="text-xs sm:text-sm leading-relaxed mb-5 ${plan.featured ? 'text-white/80' : 'text-ink-muted'}">
+              ${plan.desc[currentLang]}
+            </p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm mb-6">
+              ${plan.features[currentLang].map((feat) => `
+                <li class="flex items-start gap-2">
+                  <span class="${plan.featured ? 'text-aqua' : 'text-aqua-dark'} font-bold">✓</span>
+                  <span class="${plan.featured ? 'text-white/95' : 'text-ink/90'}">${feat}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            onclick="selectPlanForBooking('${plan.id}')"
+            class="w-full py-3.5 px-5 rounded-2xl font-heading font-bold text-sm transition-all cursor-pointer ${
+              plan.featured
+                ? 'bg-aqua-mid hover:bg-aqua-dark text-white shadow-md'
+                : 'bg-violetbrand hover:bg-violetbrand-mid text-white shadow-sm'
+            }"
+          >
+            ${i18n[currentLang].choosePlanBtn}
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function filterPlans(cat) {
+      currentPlanFilter = cat;
+      document.querySelectorAll('.plan-tab').forEach((btn) => {
+        if (btn.getAttribute('data-pfilter') === cat) {
+          btn.className = 'plan-tab active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+        } else {
+          btn.className = 'plan-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-surface-lilac cursor-pointer';
+        }
+      });
+      renderPlans();
+    }
+
+    function selectPlanForBooking(planId) {
+      const select = document.getElementById('plan-select');
+      if (select) {
+        select.value = planId;
+      }
+      resetConsultationForm();
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      showToast(i18n[currentLang].toastPlanSelected);
+    }
+
+    // =========================================================================
+    // INTERACTIVE CALORIE & MACRO ESTIMATOR
+    // =========================================================================
+    function setCalcGoal(goal) {
+      calcGoal = goal;
+      document.querySelectorAll('.calc-goal-btn').forEach((btn) => {
+        if (btn.getAttribute('data-goal') === goal) {
+          btn.className = 'calc-goal-btn active px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-violetbrand text-white border-violetbrand shadow-sm';
+        } else {
+          btn.className = 'calc-goal-btn px-3 py-2.5 rounded-2xl text-xs font-bold border transition cursor-pointer bg-surface-lilac text-ink border-surface-line hover:bg-violetbrand-mist';
+        }
+      });
+      updateMacroEstimate();
+    }
+
+    function updateMacroEstimate() {
+      const weight = parseInt(document.getElementById('calc-weight').value, 10) || 68;
+      const activity = document.getElementById('calc-activity').value;
+      document.getElementById('calc-weight-display').textContent = `${weight} kg`;
+
+      // Base maintenance multiplier by activity level
+      const activityMultipliers = {
+        light: 27,
+        moderate: 30,
+        high: 33
+      };
+
+      let calories = Math.round(weight * (activityMultipliers[activity] || 30));
+
+      // Adjust for goal
+      const noteEl = document.getElementById('res-goal-note');
+      if (calcGoal === 'lose') {
+        calories = Math.max(1350, calories - 380);
+        noteEl.textContent = i18n[currentLang].calcGoalNoteLose;
+      } else if (calcGoal === 'build') {
+        calories = calories + 260;
+        noteEl.textContent = i18n[currentLang].calcGoalNoteBuild;
+      } else {
+        noteEl.textContent = i18n[currentLang].calcGoalNoteMaintain;
+      }
+
+      // Round calories to nearest 10
+      calories = Math.round(calories / 10) * 10;
+
+      // Balanced macros: ~2.0g protein/kg, ~0.85g fat/kg, remaining calories from carbs
+      const protein = Math.round(weight * 2.0);
+      const fats = Math.round(weight * 0.85);
+      const remainingCals = Math.max(200, calories - (protein * 4 + fats * 9));
+      const carbs = Math.round(remainingCals / 4);
+
+      document.getElementById('res-calories').textContent = calories.toLocaleString();
+      document.getElementById('res-protein').textContent = `${protein}g`;
+      document.getElementById('res-carbs').textContent = `${carbs}g`;
+      document.getElementById('res-fats').textContent = `${fats}g`;
+    }
+
+    function applyMacrosToBooking() {
+      const cals = document.getElementById('res-calories').textContent;
+      const p = document.getElementById('res-protein').textContent;
+      const c = document.getElementById('res-carbs').textContent;
+      const f = document.getElementById('res-fats').textContent;
+      const weight = document.getElementById('calc-weight').value;
+
+      const planSelect = document.getElementById('plan-select');
+      if (planSelect && Array.from(planSelect.options).some((opt) => opt.value === 'meal-plan-full')) {
+        planSelect.value = 'meal-plan-full';
+      }
+      const notesEl = document.getElementById('client-notes');
+      const macroSummary = currentLang === 'en'
+        ? `Estimated targets from calculator (${weight} kg): ~${cals} kcal/day (${p} protein, ${c} carbs, ${f} fats). `
+        : `Wynik z kalkulatora (${weight} kg): ok. ${cals} kcal/dzień (${p} białka, ${c} węglowodanów, ${f} tłuszczów). `;
+
+      if (notesEl) {
+        notesEl.value = macroSummary + notesEl.value;
+      }
+      resetConsultationForm();
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      showToast(i18n[currentLang].toastMacrosApplied);
+    }
+
+    // =========================================================================
+    // BLOG RENDERING, FILTERING, SEARCH & READER MODAL
+    // =========================================================================
+    function renderBlogPosts() {
+      const grid = document.getElementById('blog-grid');
+      const emptyBox = document.getElementById('no-posts-found');
+
+      const categoryLabels = {
+        training: { en: 'Training Tips', pl: 'Trening' },
+        nutrition: { en: 'Nutrition & Recipes', pl: 'Dieta i Przepisy' },
+        mindset: { en: 'Mindset & Habits', pl: 'Nawyki i Głowa' }
+      };
+
+      const filtered = blogPosts.filter((post) => {
+        const matchesCat = currentBlogFilter === 'all' || post.category === currentBlogFilter;
+        const q = currentBlogSearch;
+        const matchesSearch = !q ||
+          post.title.en.toLowerCase().includes(q) ||
+          post.title.pl.toLowerCase().includes(q) ||
+          post.excerpt.en.toLowerCase().includes(q) ||
+          post.excerpt.pl.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyBox.classList.remove('hidden');
+        return;
+      } else {
+        emptyBox.classList.add('hidden');
+      }
+
+      grid.innerHTML = filtered.map((post) => `
+        <article class="bg-white rounded-3xl p-6 border border-surface-line shadow-brand flex flex-col justify-between hover:-translate-y-1 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs font-bold mb-3">
+              <span class="bg-aqua-soft text-aqua-dark border border-aqua/30 px-3 py-1 rounded-full">
+                ${categoryLabels[post.category][currentLang]}
+              </span>
+              <span class="text-ink-muted">${post.readTime[currentLang]}</span>
+            </div>
+
+            <h3 class="font-heading font-bold text-xl text-violetbrand-dark leading-snug mb-2.5">
+              ${post.title[currentLang]}
+            </h3>
+
+            <p class="text-sm text-ink-muted leading-relaxed mb-5">
+              ${post.excerpt[currentLang]}
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-surface-line flex items-center justify-between">
+            <span class="text-xs text-ink-muted/75">${post.date}</span>
+            <button
+              type="button"
+              onclick="openArticleModal(${post.id})"
+              class="font-heading font-bold text-sm text-violetbrand hover:text-aqua-dark transition cursor-pointer"
+            >
+              ${i18n[currentLang].readArticleBtn}
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterBlog(cat) {
+      currentBlogFilter = cat;
+      document.querySelectorAll('.blog-tab').forEach((btn) => {
+        if (btn.getAttribute('data-bfilter') === cat) {
+          btn.className = 'blog-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-violetbrand text-white shadow-sm cursor-pointer';
+        } else {
+          btn.className = 'blog-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-ink border border-surface-line hover:bg-aqua-soft cursor-pointer';
+        }
+      });
+      renderBlogPosts();
+    }
+
+    function handleBlogSearch(val) {
+      currentBlogSearch = val.trim().toLowerCase();
+      const clearBtn = document.getElementById('clear-blog-search-btn');
+      if (currentBlogSearch.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      renderBlogPosts();
+    }
+
+    function clearBlogSearch() {
+      document.getElementById('blog-search-input').value = '';
+      currentBlogSearch = '';
+      document.getElementById('clear-blog-search-btn').classList.add('hidden');
+      filterBlog('all');
+    }
+
+    function openArticleModal(id) {
+      const post = blogPosts.find((p) => p.id === id);
+      if (!post) return;
+
+      const categoryLabels = {
+        training: { en: 'Training Tips', pl: 'Trening' },
+        nutrition: { en: 'Nutrition & Recipes', pl: 'Dieta i Przepisy' },
+        mindset: { en: 'Mindset & Habits', pl: 'Nawyki i Głowa' }
+      };
+
+      document.getElementById('modal-article-category').textContent = categoryLabels[post.category][currentLang];
+      document.getElementById('modal-article-readtime').textContent = `• ${post.readTime[currentLang]}`;
+      document.getElementById('modal-article-date').textContent = `• ${post.date}`;
+      document.getElementById('modal-article-title').textContent = post.title[currentLang];
+      document.getElementById('modal-article-content').innerHTML = post.paragraphs[currentLang]
+        .map((p) => `<p>${p}</p>`)
+        .join('');
+
+      document.getElementById('article-modal').classList.remove('hidden');
+    }
+
+    function closeArticleModal() {
+      document.getElementById('article-modal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // CONSULTATION BOOKING SUBMISSION (ZERO-BACKEND WHATSAPP & EMAIL)
+    // =========================================================================
+    function setSubmitChannel(channel) {
+      submitChannel = channel;
+    }
+
+    function handleConsultationSubmit(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('client-name').value.trim();
+      const contact = document.getElementById('client-contact').value.trim();
+      const planEl = document.getElementById('plan-select');
+      const planText = planEl.options[planEl.selectedIndex].text;
+      const goalEl = document.getElementById('client-goal');
+      const goalText = goalEl.options[goalEl.selectedIndex].text;
+      const notes = document.getElementById('client-notes').value.trim();
+
+      latestInquiryText = currentLang === 'en'
+        ? `Hi Also Feel Good! 🌿 I'd like to inquire about coaching / a meal plan:\n• Name: ${name}\n• Contact: ${contact}\n• Plan: ${planText}\n• Goal: ${goalText}${notes ? `\n• Notes: ${notes}` : ''}`
+        : `Cześć Also Feel Good! 🌿 Chcę zapytać o współpracę / jadłospis:\n• Imię: ${name}\n• Kontakt: ${contact}\n• Pakiet: ${planText}\n• Cel: ${goalText}${notes ? `\n• Dodatkowe info: ${notes}` : ''}`;
+
+      const waUrl = `https://wa.me/${COACH_WHATSAPP}?text=${encodeURIComponent(latestInquiryText)}`;
+      const subject = encodeURIComponent(`Also Feel Good Inquiry — ${name}`);
+      const mailtoUrl = `mailto:${COACH_EMAIL}?subject=${subject}&body=${encodeURIComponent(latestInquiryText)}`;
+
+      document.getElementById('booking-summary-box').textContent = latestInquiryText;
+      document.getElementById('confirm-wa-href').href = waUrl;
+      document.getElementById('confirm-email-href').href = mailtoUrl;
+
+      document.getElementById('consultation-form').classList.add('hidden');
+      document.getElementById('booking-confirmation').classList.remove('hidden');
+
+      if (submitChannel === 'email') {
+        window.location.href = mailtoUrl;
+      } else {
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    function copyInquiryMessage() {
+      if (!latestInquiryText) return;
+      const temp = document.createElement('textarea');
+      temp.value = latestInquiryText;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast(i18n[currentLang].toastCopied);
+      } catch (err) {
+        showToast(latestInquiryText);
+      }
+      document.body.removeChild(temp);
+    }
+
+    function resetConsultationForm() {
+      document.getElementById('booking-confirmation').classList.add('hidden');
+      document.getElementById('consultation-form').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // MOBILE MENU & TOAST HELPERS
+    // =========================================================================
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+      document.getElementById('icon-menu-open').classList.toggle('hidden');
+      document.getElementById('icon-menu-close').classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+      document.getElementById('icon-menu-open').classList.remove('hidden');
+      document.getElementById('icon-menu-close').classList.add('hidden');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-banner');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+      setLanguage('en');
+    });
+  </script>
+</body>
+</html>
